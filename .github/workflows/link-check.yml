@@ -1,0 +1,64 @@
+name: Semi-Annual Link Audit & Guardrail Tests
+
+on:
+  schedule:
+    # Runs at 9:00 AM UTC on January 1 and July 1 every year
+    - cron: "0 9 1 1,7 *"
+  push:
+    paths:
+      - "data/content.json"
+      - "index.html"
+      - "js/app.js"
+      - "staticwebapp.config.json"
+  pull_request:
+    paths:
+      - "data/content.json"
+      - "index.html"
+      - "js/app.js"
+      - "staticwebapp.config.json"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  audit-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Run zero-PHI and pediatric content parity tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Run link checker against data/content.json
+        id: check
+        continue-on-error: true
+        run: python scripts/check_links.py
+
+      - name: Open GitHub Issue if broken links found
+        if: steps.check.outcome == 'failure' && github.event_name != 'pull_request'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const report = fs.existsSync('link-check-report.md')
+              ? fs.readFileSync('link-check-report.md', 'utf8')
+              : 'Link audit failed. Check the workflow logs.';
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: 'Link Audit Alert: Broken URL(s) in Joplin RiteCare Finder',
+              body: `${report}\n---\n*Generated automatically by the Semi-Annual Link Audit workflow.*`,
+              labels: ['maintenance']
+            });
+
+      - name: Fail job if hard broken links exist
+        if: steps.check.outcome == 'failure'
+        run: exit 1
