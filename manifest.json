@@ -1,0 +1,17 @@
+{
+  "name": "Joplin RiteCare: Where to Start Finder",
+  "short_name": "RiteCare Guide",
+  "description": "Free, private guide to children's speech, language, hearing, and statewide Missouri child & parent appointment transportation resources.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f2eb",
+  "theme_color": "#143d59",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

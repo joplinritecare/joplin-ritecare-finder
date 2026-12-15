@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Joplin RiteCare — 4x6 Exam-Room QR Card (Print Template)</title>
+  <style>
+    @page { size: 4in 6in; margin: 0; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: #e5e7eb;
+      display: flex;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .card {
+      width: 4in;
+      height: 6in;
+      background: #ffffff;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .card-header {
+      background: #143d59;
+      color: #ffffff;
+      text-align: center;
+      padding: 0.34in 0.25in 0.24in;
+    }
+    .card-header h1 {
+      margin: 0;
+      font-size: 20pt;
+      letter-spacing: 0.01em;
+    }
+    .card-header p {
+      margin: 4pt 0 0;
+      font-size: 10.5pt;
+      color: #bce3e4;
+      font-weight: 600;
+    }
+    .card-body {
+      flex: 1;
+      padding: 0.22in 0.28in;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .prompt-en {
+      font-size: 11.8pt;
+      font-weight: 700;
+      color: #132533;
+      margin: 0;
+    }
+    .prompt-es {
+      font-size: 9.8pt;
+      color: #2e7d82;
+      font-weight: 600;
+      margin: 4pt 0 0;
+    }
+    .qr-slot {
+      width: 2in;
+      height: 2in;
+      border: 2px dashed #2e7d82;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #425766;
+      font-size: 8.8pt;
+      padding: 0.18in;
+      box-sizing: border-box;
+      background: #f6fbfb;
+    }
+    .url-display {
+      font-size: 11pt;
+      font-weight: 700;
+      color: #143d59;
+      margin: 0;
+    }
+    .sub-bullets {
+      font-size: 8.5pt;
+      color: #425766;
+      margin: 4pt 0 0;
+      line-height: 1.4;
+    }
+    .card-footer {
+      background: #f4f2eb;
+      border-top: 1px solid #d8e1e4;
+      padding: 0.13in 0.2in;
+      text-align: center;
+      font-size: 7.4pt;
+      color: #425766;
+    }
+    @media print {
+      body { background: none; padding: 0; }
+      .card { box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="card-header">
+      <h1>Joplin RiteCare</h1>
+      <p>Where to Start Finder &bull; En Espa&ntilde;ol</p>
+    </div>
+    <div class="card-body">
+      <div>
+        <p class="prompt-en">Worried about your child&rsquo;s speech, language, or hearing?</p>
+        <p class="prompt-es">&iquest;Le preocupa el habla, el lenguaje o la audici&oacute;n de su hijo?</p>
+      </div>
+      <div class="qr-slot">
+        Replace this box with your static QR code PNG pointing to:<br><br>
+        <strong>https://start.joplinritecare.org</strong>
+      </div>
+      <div>
+        <p class="url-display">start.joplinritecare.org</p>
+        <p class="sub-bullets">
+          Milestones &bull; First Steps &bull; School evaluations &bull; Statewide family rides &bull; RiteCare help<br>
+          100% Private &bull; No login required &bull; Transporte familiar en todo Missouri
+        </p>
+      </div>
+    </div>
+    <div class="card-footer">
+      Valley of Joplin Scottish Rite Care, Inc. &bull; 501(c)(3) &bull; (417) 623-3219<br>
+      Educational navigation only. Not medical or legal advice.
+    </div>
+  </div>
+</body>
+</html>

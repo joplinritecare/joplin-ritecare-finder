@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#143d59">
+  <meta name="description" content="Free, private guide to children's speech, language, hearing, and statewide Missouri child and parent appointment transportation resources by Joplin RiteCare.">
+  <title>Joplin RiteCare — Where to Start Finder</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+  <link rel="apple-touch-icon" href="icons/icon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="header-top">
+        <div class="brand">
+          <img src="icons/icon.svg" alt="" class="brand-logo" width="40" height="40">
+          <div>
+            <h1 id="brand-title" class="brand-title">Joplin RiteCare</h1>
+            <p id="brand-subtitle" class="brand-subtitle">Where to Start Finder</p>
+          </div>
+        </div>
+        <button type="button" id="lang-toggle" class="lang-toggle" aria-label="Switch language to Spanish">
+          Español
+        </button>
+      </div>
+      <p id="intro-text" class="intro-text">
+        Worried about your child's speech, language, or hearing? Tap two choices below for clear next steps and child-friendly ride options across all of Missouri.
+      </p>
+      <div id="privacy-badge" class="privacy-badge" role="note">
+        100% Private • Nothing you tap is saved or shared
+      </div>
+    </header>
+
+    <main class="app-main" id="main-content">
+      <section class="step-section" aria-labelledby="step1-label">
+        <h2 id="step1-label" class="step-heading">1. Child's Age</h2>
+        <div id="age-options" class="pill-group" role="radiogroup" aria-labelledby="step1-label"></div>
+      </section>
+
+      <section class="step-section" aria-labelledby="step2-label">
+        <h2 id="step2-label" class="step-heading">2. Main Worry</h2>
+        <div id="worry-options" class="pill-group" role="radiogroup" aria-labelledby="step2-label"></div>
+        <p id="worry-hint" class="worry-hint"></p>
+      </section>
+
+      <section class="roadmap-panel" aria-labelledby="step3-label">
+        <div class="roadmap-header">
+          <div>
+            <h2 id="step3-label" class="step-heading">3. Your Next Steps</h2>
+            <p id="step3-subtitle" class="roadmap-subtitle">Your Missouri Family Roadmap</p>
+          </div>
+          <button type="button" id="print-btn" class="print-btn">Print This Roadmap</button>
+        </div>
+
+        <div id="live-status" class="sr-only" aria-live="polite"></div>
+        <div id="roadmap-cards" class="card-list"></div>
+
+        <aside id="tip-box" class="tip-box" aria-labelledby="tip-header">
+          <strong id="tip-header" class="tip-title">Helpful Tip</strong>
+          <p id="tip-text" class="tip-text"></p>
+        </aside>
+
+        <aside id="hearing-callout" class="callout-box" hidden aria-labelledby="hearing-callout-title">
+          <h3 id="hearing-callout-title" class="callout-title">Insurance &amp; Hearing Aid Help</h3>
+          <p id="hearing-callout-body" class="callout-body"></p>
+          <div class="callout-actions">
+            <a id="hearing-callout-link" class="inline-link" href="#" target="_blank" rel="noopener noreferrer"></a>
+            <a id="hearing-callout-phone" class="phone-chip" href="#"></a>
+          </div>
+        </aside>
+
+        <div class="ride-jump-wrap">
+          <button type="button" id="ride-jump-btn" class="ride-jump-btn" aria-controls="transport-section">
+            Need a ride to appointments? See Missouri child &amp; parent ride options &darr;
+          </button>
+        </div>
+      </section>
+
+      <section id="transport-section" class="transport-panel" aria-labelledby="transport-heading">
+        <div class="transport-header">
+          <div>
+            <h2 id="transport-heading" class="step-heading">4. Need a Ride to Appointments?</h2>
+            <p id="transport-subtitle" class="roadmap-subtitle"></p>
+          </div>
+          <button type="button" id="transport-toggle" class="toggle-btn" aria-expanded="false" aria-controls="transport-body">
+            Show Ride Options
+          </button>
+        </div>
+
+        <div id="transport-body" class="transport-body" hidden>
+          <!-- Pediatric & Parent Rules Callout -->
+          <aside class="family-rules-box" aria-labelledby="family-rules-title">
+            <h3 id="family-rules-title" class="family-rules-title"></h3>
+            <ul id="family-rules-list" class="family-rules-list"></ul>
+          </aside>
+
+          <!-- Card A: Statewide MO HealthNet NEMT -->
+          <article class="resource-card is-transport">
+            <span id="nemt-badge" class="card-badge"></span>
+            <h3 id="nemt-title" class="card-title"></h3>
+            <p id="nemt-body" class="card-desc"></p>
+            <p id="nemt-child-policy" class="child-policy-box"></p>
+            <div class="card-actions">
+              <a id="nemt-link" class="action-btn" href="#" target="_blank" rel="noopener noreferrer"></a>
+            </div>
+            <p id="nemt-plans-heading" class="plans-heading"></p>
+            <div id="nemt-plans-list" class="plans-grid"></div>
+            <p id="nemt-complaint-note" class="phone-note"></p>
+          </article>
+
+          <!-- Statewide 7-Region Selector -->
+          <div class="region-picker">
+            <p id="region-prompt" class="region-prompt"></p>
+            <div id="region-options" class="region-pill-grid" role="radiogroup" aria-labelledby="region-prompt"></div>
+            <p id="region-counties" class="region-counties"></p>
+          </div>
+
+          <div id="regional-providers-list" class="card-list"></div>
+
+          <!-- Statewide Safety Net (MO Rides + 2-1-1 Missouri) -->
+          <article class="resource-card is-transport">
+            <span id="statewide-badge" class="card-badge"></span>
+            <h3 id="statewide-title" class="card-title"></h3>
+            <p id="statewide-body" class="card-desc"></p>
+            <div id="statewide-options-list" class="sub-resource-list"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="out-of-area" aria-labelledby="out-of-area-title">
+        <h2 id="out-of-area-title" class="out-of-area-title">Live outside the Joplin / Southwest Missouri area?</h2>
+        <p id="out-of-area-body" class="out-of-area-body"></p>
+        <div class="out-of-area-links">
+          <a id="mo-locations-link" class="secondary-link" href="#" target="_blank" rel="noopener noreferrer"></a>
+          <a id="national-link" class="secondary-link" href="#" target="_blank" rel="noopener noreferrer"></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p id="disclaimer-text" class="disclaimer-text"></p>
+      <p id="review-stamp" class="review-stamp"></p>
+    </footer>
+  </div>
+
+  <noscript>
+    <div class="noscript-banner">
+      Please enable JavaScript to use the interactive finder, or visit
+      <a href="https://portal.joplinritecare.org">portal.joplinritecare.org</a>
+      or call Joplin RiteCare at 417-623-3219.
+    </div>
+  </noscript>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

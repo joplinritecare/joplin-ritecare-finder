@@ -1,0 +1,1045 @@
+{
+  "meta": {
+    "version": "1.4.0",
+    "lastReviewed": "2026-12-15",
+    "organization": "Valley of Joplin Scottish Rite Care, Inc.",
+    "serviceFootprint": "Missouri Statewide Child & Parent Transportation Guide + Joplin RiteCare Navigator",
+    "portalUrl": "https://portal.joplinritecare.org",
+    "joplinPhone": "417-623-3219"
+  },
+  "ui": {
+    "en": {
+      "pageTitle": "Joplin RiteCare — Where to Start Finder",
+      "brandTitle": "Joplin RiteCare",
+      "brandSubtitle": "Where to Start Finder",
+      "introText": "Worried about your child's speech, language, or hearing? Tap two choices below for clear next steps and child-friendly ride options across all of Missouri.",
+      "privacyBadge": "100% Private • Nothing you tap is saved or shared",
+      "step1Label": "1. Child's Age",
+      "step2Label": "2. Main Worry",
+      "step3Label": "3. Your Next Steps",
+      "step3Subtitle": "Your Missouri Family Roadmap",
+      "ages": [
+        {
+          "id": "0-3",
+          "label": "0–3 Years"
+        },
+        {
+          "id": "3-5",
+          "label": "3–5 Years"
+        },
+        {
+          "id": "6-18",
+          "label": "6–18 Years"
+        }
+      ],
+      "worries": [
+        {
+          "id": "speech",
+          "label": "Speech",
+          "hint": "Talking clearly, sounds, or stuttering"
+        },
+        {
+          "id": "language",
+          "label": "Language",
+          "hint": "Understanding words or putting ideas together"
+        },
+        {
+          "id": "hearing",
+          "label": "Hearing",
+          "hint": "Responding to sounds, ears, or hearing aids"
+        }
+      ],
+      "openLinkLabel": "Open Resource",
+      "callLabel": "Call",
+      "printButton": "Print This Roadmap",
+      "tipHeader": "Helpful Tip",
+      "hearingCalloutTitle": "Insurance & Hearing Aid Help",
+      "hearingCalloutBody": "MO HealthNet (Medicaid) covers hearing aids for children under age 21. If you have private insurance through work, ask HR one question: \"Does our plan follow Missouri's child hearing aid law, or is it self-funded?\" If insurance says no, Joplin RiteCare may be able to help.",
+      "hearingCalloutLinkText": "MO HealthNet Child Coverage (HCY)",
+      "hearingCalloutLinkUrl": "https://dss.mo.gov/mhd/children",
+      "hearingCalloutPhone": "800-392-2161",
+      "rideJumpLabel": "Need a ride to appointments? See Missouri child & parent ride options",
+      "transportSection": {
+        "heading": "4. Need a Ride to Appointments?",
+        "subtitle": "Child- and parent-verified ride options across all 7 Missouri regions—with car seat, escort, and fare rules.",
+        "toggleShow": "Show Ride Options",
+        "toggleHide": "Hide Ride Options",
+        "familyRulesTitle": "Before You Ride With a Child (Read First)",
+        "familyRules": [
+          "Ages 0–3 (First Steps): Most early intervention visits happen in your home or childcare, so families rarely need a ride.",
+          "Ages 3–18 (School IEP): When speech, language, or hearing care is in your child's IEP, your public school district provides transportation—not MO HealthNet NEMT.",
+          "Car Seats & Boosters: Almost all rural buses, volunteer drivers, and NEMT require parents to bring their own approved car seat for children under age 4 or under 40 lbs (no lap riding). Rare exception: St. Louis Metro Call-A-Ride provides a car seat if you ask when booking.",
+          "Parent / Adult Escort: Minors must ride with an adult on almost all medical and rural rides. On MO HealthNet NEMT, a parent MUST ride with children under 17, and 1 parent rides FREE with any child under 21."
+        ],
+        "nemtBadge": "Statewide • MO HealthNet (Medicaid)",
+        "nemtTitle": "Free Rides or Gas Money (NEMT)",
+        "nemtBody": "Covers free rides to MO HealthNet medical, audiology, and outpatient therapy visits—or helps pay gas costs if you or a friend drives. Schedule at least 3 days ahead online, via the MTM Link Member app, or by phone (Mon–Fri, 7 AM–6 PM). Free interpreters & Relay 711 available.",
+        "nemtChildPolicy": "Child & Parent Rule: A parent/guardian MUST ride with children under 17, and 1 parent rides FREE for any child under 21 when requested. Bring your own car seat/booster. (School IEP services are transported by your school district.)",
+        "nemtLinkText": "MO HealthNet NEMT Parent FAQ",
+        "nemtUrl": "https://dss.mo.gov/non-emergency-medical-transportation-nemt-faqs-participants",
+        "nemtPlansHeading": "Tap your child's Medicaid plan to schedule:",
+        "nemtPlans": [
+          {
+            "name": "MO HealthNet (Straight Medicaid)",
+            "phone": "866-269-5927"
+          },
+          {
+            "name": "Home State Health",
+            "phone": "855-694-4663"
+          },
+          {
+            "name": "Healthy Blue",
+            "phone": "888-597-1193"
+          },
+          {
+            "name": "UnitedHealthcare",
+            "phone": "844-529-1801"
+          },
+          {
+            "name": "Show Me Healthy Kids",
+            "phone": "877-236-1020"
+          }
+        ],
+        "nemtComplaintNote": "Ride more than 15 min late? Call MTM 'Where's My Ride?' at 866-269-5944 (TTY: 711). To file a complaint, call MTM 'We Care' at 866-436-0457.",
+        "regionPrompt": "Select your Missouri region for local child & parent ride options:",
+        "childRuleLabel": "Child & Parent Rule:",
+        "regions": [
+          {
+            "id": "southwest",
+            "label": "Southwest MO",
+            "counties": "Joplin, Carthage, Springfield & Branson (Jasper, Newton, Barton, McDonald, Greene, Christian, Taney, Stone, Barry, Lawrence, Dade, Webster, Polk, Dallas, Wright, Douglas, Ozark)",
+            "providers": [
+              {
+                "badge": "Barton • Jasper • Newton • McDonald",
+                "name": "Community Action Ride System (CARS)",
+                "description": "Free volunteer-driver rides to medical appointments for residents of Barton, Jasper, Newton, and McDonald counties—no Medicaid needed. Set up a quick 60-second rider profile at least 48 hours ahead.",
+                "childPolicy": "Minor children MUST be accompanied by a parent or adult. Bring your own car seat/booster. Vehicles are not wheelchair-accessible.",
+                "url": "https://www.escswa.org/cars/",
+                "linkText": "CARS Ride Info (ESC)",
+                "phone": "417-438-2925",
+                "note": "Hours: Mon–Fri 8 AM–5 PM (48-hour notice recommended; rides depend on driver availability)."
+              },
+              {
+                "badge": "Southwest Rural & Intercity Express",
+                "name": "OATS Transit — Southwest Region",
+                "description": "Wheelchair-accessible rural buses for all ages across Southwest Missouri, plus scheduled Express routes from Branson/Taney, Stone, Barry, McDonald, and Newton counties to Springfield or Joplin.",
+                "childPolicy": "All ages welcome. Children weighing under 40 lbs MUST ride in a parent-supplied approved child safety seat (conventional belts are only safe over 40 lbs; no lap holding).",
+                "url": "https://www.oatstransit.org/southwest-mo-express",
+                "linkText": "OATS SW Express & Schedules",
+                "phone": "417-887-9272",
+                "note": "Also toll-free 800-770-6287 (Mon–Fri, 7 AM–2 PM). Reserve 48 hours ahead; fares pre-loaded ($10 min, no cash on bus)."
+              },
+              {
+                "badge": "Greater Joplin Metro",
+                "name": "Joplin Transit — FLEX (formerly MAPS) & LINK",
+                "description": "Low-cost, wheelchair-accessible curb-to-curb on-demand paratransit (FLEX) and fixed-route LINK buses inside Joplin.",
+                "childPolicy": "Bring an approved car seat/booster for young children on curb-to-curb FLEX vans; adult supervision required for young riders.",
+                "url": "https://www.joplinmo.gov/roads-transportation/public-transit/flex-service-formerly-maps-metro-area-paratransit-system",
+                "linkText": "Joplin FLEX Transit Info",
+                "phone": "417-626-8607",
+                "note": "Call dispatch to register and schedule FLEX trips."
+              },
+              {
+                "badge": "Springfield City Limits",
+                "name": "City Utilities Transit (The Bus) & Access Express",
+                "description": "Fixed-route city buses across Springfield plus Access Express ($2 one-way) ADA curb-to-curb paratransit for eligible riders with disabilities.",
+                "childPolicy": "City Buses: Children under 5 ride FREE with an adult; ages 5–18 are $1 ($2 daily pass). Access Express: You MUST reserve seats for every parent/PCA and child when booking—unreserved riders cannot board. All riders must wear seat belts.",
+                "url": "https://www.cityutilities.net/161/Fares",
+                "linkText": "CU Bus Fares & Access Express",
+                "phone": "417-831-8711",
+                "note": "Access Express scheduling: 417-831-8711 (Spanish docs at cutransit.net/spanish). General Bus info: 417-831-8782."
+              },
+              {
+                "badge": "Polk • Dallas • Cedar • Vernon & North",
+                "name": "New Growth Transit",
+                "description": "Free volunteer-driver medical rides for non-Medicaid residents of rural West-Central counties—including trips into Springfield or Joplin. (Medicaid riders must book through MTM at 866-269-5927.)",
+                "childPolicy": "A parent/adult must accompany minors and bring an approved car seat/booster for young children. Call at least 48 hours ahead.",
+                "url": "https://www.newgrowthmo.org/transit",
+                "linkText": "New Growth Transit",
+                "phone": "417-283-7991",
+                "note": "Schedule Mon–Fri, 8 AM–4 PM."
+              }
+            ]
+          },
+          {
+            "id": "kc-west",
+            "label": "Kansas City & West-Central",
+            "counties": "KC Metro, Independence, Warrensburg & Sedalia (Jackson, Clay, Platte, Cass, Johnson, Pettis, Lafayette, Saline, Henry, Benton, Bates, Vernon, St. Clair, Cedar, Hickory)",
+            "providers": [
+              {
+                "badge": "Kansas City Metro & Independence",
+                "name": "RideKC Bus, RideKC Freedom & IRIS",
+                "description": "Metro buses ($2 single / $4 daily cap; contactless tap or RideKC GO app—no cash on bus), RideKC Freedom ADA paratransit, and IRIS on-demand rides ($5).",
+                "childPolicy": "RideKC Buses: Children 5 & under ride FREE; ages 6–18 & income-based riders pay HALF-PRICE ($1). RideKC Freedom members ride buses FREE. IRIS: Kids 11 & under must ride with someone 12+, and ages 7 & under must use a parent-supplied car seat/booster.",
+                "url": "https://ridekc.org/fares-passes/",
+                "linkText": "RideKC Fares & Transit",
+                "phone": "816-221-0660",
+                "note": "RideKC Freedom ADA reservations/eligibility (Spanish available): 816-842-9070."
+              },
+              {
+                "badge": "Pediatric Specialty Visits (KC)",
+                "name": "Children's Mercy Medical Social Work",
+                "description": "If your child has an appointment at Children's Mercy (audiology, ENT, speech, or the KC RiteCare Clinic), social workers connect families to transportation support and resources.",
+                "childPolicy": "Built specifically for pediatric patients and parents—24/7 social work phone line for transportation support, lodging, and family needs.",
+                "url": "https://www.childrensmercy.org/your-visit/family-support-and-resources/social-work/medical-social-work-services/",
+                "linkText": "Children's Mercy Social Work",
+                "phone": "816-234-3670",
+                "note": "Available 24/7; call ahead of your child's clinic appointment."
+              },
+              {
+                "badge": "Warrensburg • Sedalia • West-Central Rural",
+                "name": "OATS Transit — Midwest Region",
+                "description": "Wheelchair-accessible rural buses for all ages across Bates, Benton, Henry, Hickory, Johnson, Lafayette, Pettis, Saline, St. Clair, and Vernon counties.",
+                "childPolicy": "All ages welcome. Children weighing under 40 lbs MUST ride in a parent-supplied approved car seat (no lap holding).",
+                "url": "https://www.oatstransit.org/schedules",
+                "linkText": "OATS County Schedules",
+                "phone": "660-827-2611",
+                "note": "Also toll-free 800-276-6287. Reserve at least a day ahead; fares pre-loaded ($10 min, no cash on bus)."
+              },
+              {
+                "badge": "12 West-Central Rural Counties",
+                "name": "New Growth Transit",
+                "description": "Free volunteer-driver rides to medical appointments for non-Medicaid residents of Bates, Benton, Cedar, Henry, Hickory, St. Clair, Vernon, and nearby counties. (Medicaid riders book via MTM at 866-269-5927.)",
+                "childPolicy": "A parent/adult must accompany minors and bring an approved car seat/booster for young children. Call 48 hours ahead.",
+                "url": "https://www.newgrowthmo.org/transit",
+                "linkText": "New Growth Transit",
+                "phone": "417-283-7991",
+                "note": "Schedule Mon–Fri, 8 AM–4 PM."
+              }
+            ]
+          },
+          {
+            "id": "northwest",
+            "label": "Northwest MO",
+            "counties": "St. Joseph, Maryville, Chillicothe & Trenton (Buchanan, Andrew, Atchison, Holt, Nodaway, Worth, Gentry, DeKalb, Clinton, Caldwell, Daviess, Harrison, Mercer, Grundy, Livingston, Carroll, Ray)",
+            "providers": [
+              {
+                "badge": "St. Joseph City Area",
+                "name": "St. Joseph Transit (Go St. Joe)",
+                "description": "Low-cost city buses ($0.50 adult fare) with route-deviation pickup options across St. Joseph.",
+                "childPolicy": "Children under 6 ride FREE (limit 2 per paid fare); youth ages 6–18 pay $0.40. Children under age 9 MUST ride with someone age 12+. Personal Care Attendant rides FREE with disabled rider.",
+                "url": "https://www.stjosephmo.gov/404/Fares",
+                "linkText": "St. Joseph Transit Fares",
+                "phone": "816-233-6700",
+                "note": "Exact change required (drivers don't carry change) or use Token Transit app."
+              },
+              {
+                "badge": "Northwest Rural & Intercity",
+                "name": "OATS Transit — Northwest Region",
+                "description": "Wheelchair-accessible rural and intercity buses for all ages across Northwest Missouri counties (including trips to St. Joseph and KC).",
+                "childPolicy": "All ages welcome. Children weighing under 40 lbs MUST ride in a parent-supplied approved car seat (no lap holding).",
+                "url": "https://www.oatstransit.org/schedules",
+                "linkText": "OATS County Schedules",
+                "phone": "816-279-3131",
+                "note": "General OATS help: 888-875-6287. Reserve ahead; fares pre-loaded ($10 min, no cash on bus)."
+              }
+            ]
+          },
+          {
+            "id": "central",
+            "label": "Central / Mid-MO",
+            "counties": "Columbia, Jefferson City, Lake of the Ozarks, Lebanon & Waynesville (Boone, Cole, Callaway, Camden, Cooper, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Pulaski)",
+            "providers": [
+              {
+                "badge": "Columbia City Limits • 100% FREE",
+                "name": "Go COMO (Columbia Transit & Paratransit)",
+                "description": "Fixed-route city buses across Columbia plus curb-to-curb paratransit for certified riders—ideal for MU Health Care and MU Combs Language Preschool visits.",
+                "childPolicy": "100% FARE-FREE for all ages on both buses and eligible paratransit. Parents with small children may board through the front door; bring a car seat for young children on paratransit vans.",
+                "url": "https://www.gocomotransit.com/riderguide/",
+                "linkText": "Go COMO Rider Guide",
+                "phone": "573-874-2489",
+                "note": "Mon–Fri 6:25 AM–6:40 PM, Sat 10 AM–6:40 PM. Phone help available in other languages."
+              },
+              {
+                "badge": "Jefferson City Area",
+                "name": "JEFFTRAN & Handi-Wheels Paratransit",
+                "description": "Fixed-route city buses ($1.50 exact fare, free transfers) and Handi-Wheels ADA paratransit in Jefferson City.",
+                "childPolicy": "JEFFTRAN Buses: Children under 6 ride FREE when accompanied by an adult. Handi-Wheels Paratransit: Children under 5 ride FREE; all children MUST be accompanied by an adult.",
+                "url": "https://www.jeffersoncitymo.gov/government/transit/fares.php",
+                "linkText": "JEFFTRAN Fares & Paratransit",
+                "phone": "573-634-6477",
+                "note": "Dispatch Mon–Fri, 8 AM–5:30 PM. ADA accommodations: 573-634-6570."
+              },
+              {
+                "badge": "14 Mid-Missouri Rural Counties",
+                "name": "OATS Transit — Mid-Missouri Region",
+                "description": "Wheelchair-accessible rural transit for all ages across Boone, Cole, Callaway, Camden, Laclede (Lebanon), Pulaski (Waynesville), Miller, Morgan, and nearby counties.",
+                "childPolicy": "All ages welcome. Children weighing under 40 lbs MUST ride in a parent-supplied approved car seat (no lap holding).",
+                "url": "https://www.oatstransit.org/schedules",
+                "linkText": "OATS County Schedules",
+                "phone": "800-269-6287",
+                "note": "Local Mid-MO office: 573-449-3789 (Mon–Fri, 8 AM–4 PM). Fares pre-loaded ($10 min, no cash on bus)."
+              }
+            ]
+          },
+          {
+            "id": "northeast",
+            "label": "Northeast MO",
+            "counties": "Kirksville, Hannibal, Moberly, Macon & Mexico (Adair, Audrain, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Schuyler, Scotland, Shelby, Warren)",
+            "providers": [
+              {
+                "badge": "Kirksville & 15-Mile Radius",
+                "name": "Kirk-Tran (Operated by OATS)",
+                "description": "Point-to-point demand-response and hourly deviated fixed-route transit in Kirksville (stops include Truman State RiteCare Literacy Lab and Adair County Health Dept.).",
+                "childPolicy": "Children under age 12 ride FREE when accompanied by a parent or guardian ($3 in-city / $4 within 15 miles for the adult). Bring a car seat for children under 40 lbs.",
+                "url": "https://kirksvillecity.com/p/kirk-tran",
+                "linkText": "Kirk-Tran Schedules & Info",
+                "phone": "800-654-6287",
+                "note": "Book demand-response rides the day before (Mon–Fri, 6 AM–6 PM). Exact change required."
+              },
+              {
+                "badge": "17 Northeast Rural Counties",
+                "name": "OATS Transit — Northeast Region",
+                "description": "Wheelchair-accessible rural and intercity buses for all ages across Hannibal/Marion, Moberly/Randolph, Macon, Audrain, Pike, Lincoln, and neighboring counties.",
+                "childPolicy": "All ages welcome. Children weighing under 40 lbs MUST ride in a parent-supplied approved car seat (no lap holding).",
+                "url": "https://www.oatstransit.org/schedules",
+                "linkText": "OATS County Schedules",
+                "phone": "660-415-0901",
+                "note": "General OATS help: 888-875-6287. Reserve ahead; fares pre-loaded ($10 min, no cash on bus)."
+              }
+            ]
+          },
+          {
+            "id": "stl-east",
+            "label": "St. Louis & East-Central",
+            "counties": "St. Louis City & County, St. Charles, Jefferson & Franklin counties",
+            "providers": [
+              {
+                "badge": "St. Louis City & County • Car Seat Supplied",
+                "name": "Metro Transit (MetroBus, MetroLink, Call-A-Ride & Via)",
+                "description": "MetroBus & MetroLink across St. Louis, Via Metro STL public microtransit in select zones, and Call-A-Ride ADA door-to-door paratransit for eligible riders with disabilities.",
+                "childPolicy": "MetroBus/Link: Kids 4 & under FREE; ages 5–12 half-price. Call-A-Ride: Children pay regular fare at any age, MUST be supervised by an adult, Personal Care Attendant rides FREE, and Call-A-Ride PROVIDES a car seat for age 4 & under / under 40 lbs—ask when booking! Via STL: Under 13 must ride with a parent/guardian.",
+                "url": "https://www.metrostlouis.org/metro-call-a-ride/rider-guide/",
+                "linkText": "Metro & Call-A-Ride Guide",
+                "phone": "314-231-2345",
+                "note": "Call-A-Ride reservations: 314-982-1505 (Opt. 3); eligibility: 314-982-1510. Text help: 314-207-9786."
+              },
+              {
+                "badge": "Pediatric Specialty Visits (St. Louis)",
+                "name": "St. Louis Children's Hospital Social Work",
+                "description": "If your child is seen at St. Louis Children's Hospital (audiology, ENT, or speech), social workers help families find insurance coverage or financial assistance for appointment travel.",
+                "childPolicy": "Dedicated to pediatric patients and parents—ask your clinic nurse or call to connect with a social worker about transportation help.",
+                "url": "https://www.stlouischildrens.org/conditions-treatments/social-work-and-chaplaincy/faq",
+                "linkText": "SLCH Family & Social Work FAQ",
+                "phone": "314-454-5437",
+                "note": "Appointments & family support routing: 314-454-5437."
+              },
+              {
+                "badge": "Franklin • Jefferson • St. Charles • Outer St. Louis Co.",
+                "name": "OATS Transit — Mideast Region",
+                "description": "Wheelchair-accessible rural and suburban public transit for all ages in outer collar counties where Metro does not reach.",
+                "childPolicy": "All ages welcome. Children weighing under 40 lbs MUST ride in a parent-supplied approved car seat (no lap holding).",
+                "url": "https://www.oatstransit.org/schedules",
+                "linkText": "OATS County Schedules",
+                "phone": "314-888-6720",
+                "note": "General OATS help: 888-875-6287. Reserve ahead; fares pre-loaded ($10 min, no cash on bus)."
+              }
+            ]
+          },
+          {
+            "id": "south-southeast",
+            "label": "South-Central & Southeast MO",
+            "counties": "Rolla, West Plains, Poplar Bluff, Farmington, Cape Girardeau & Bootheel (Phelps, Dent, Texas, Howell, Shannon, Oregon, Butler, St. Francois, Madison, Cape Girardeau, Perry, Ste. Genevieve, Scott, Bootheel)",
+            "providers": [
+              {
+                "badge": "22 South-Central & SE Counties",
+                "name": "SMTS (Southeast Missouri Transportation Service)",
+                "description": "Wheelchair-accessible door-to-door transit for all ages, Rolla/Farmington local Connect routes, and long-distance group medical trips to Springfield, Columbia, and St. Louis.",
+                "childPolicy": "Children under 16 MUST ride with a parent or guardian. Children under age 4 OR under 40 lbs MUST use a parent-supplied child safety seat (NO lap riding, no exceptions). Kids under 5 ride FREE on fixed routes.",
+                "url": "https://ridesmts.org/service-options/",
+                "linkText": "SMTS Service & Schedules",
+                "phone": "800-273-0646",
+                "note": "Local dispatch: Rolla/Phelps 573-364-7687 (long-distance 573-729-3133); Howell/Texas 833-838-6786. Relay MO TTY: 800-735-2966."
+              },
+              {
+                "badge": "Cape Girardeau County",
+                "name": "Cape Girardeau County Transit Authority (CGCTA)",
+                "description": "Free fixed-route bus inside Cape Girardeau city limits plus countywide demand-response and ADA paratransit vans.",
+                "childPolicy": "Open to all ages; Personal Care Attendant rides FREE on ADA paratransit. Bring an approved car seat/booster for young children on vans.",
+                "url": "https://www.cgcta.com/",
+                "linkText": "CGCTA Routes & Rides",
+                "phone": "573-335-5533",
+                "note": "Reserve demand-response/paratransit rides in advance (Mon–Fri, 8 AM–4:30 PM)."
+              },
+              {
+                "badge": "Scott County • Sikeston / Bootheel",
+                "name": "Scott County Transit System (SCTS)",
+                "description": "Nonprofit public demand-response and fixed-route transit serving families across Scott County and the Sikeston area.",
+                "childPolicy": "All ages welcome (reduced fares for children 15 & under); medical equipment permitted on board. Bring an approved car seat/booster for young children.",
+                "url": "https://scottcountytransitsystem.org/",
+                "linkText": "Scott County Transit Info",
+                "phone": "573-472-3030",
+                "note": "Call ahead to reserve in-town or county trips; Relay 711 supported."
+              }
+            ]
+          }
+        ],
+        "statewideBadge": "Every Missouri County",
+        "statewideTitle": "Still Need a Ride or Gas Help?",
+        "statewideBody": "Search every public, medical, and nonprofit transit provider in your county, or call 2-1-1 for emergency gas vouchers and local community rides.",
+        "statewideOptions": [
+          {
+            "name": "MO Rides County Directory",
+            "note": "Look up every local bus, volunteer driver, and medical transit option by Missouri county.",
+            "url": "https://morides.org/",
+            "linkText": "Search MO Rides",
+            "phone": "844-836-7433"
+          },
+          {
+            "name": "United Way 2-1-1 Missouri",
+            "note": "Free 24/7 confidential helpline for local gas vouchers, community rides, and family resources (or dial 211).",
+            "url": "https://www.211helps.org/",
+            "linkText": "Visit 211 Missouri",
+            "phone": "800-427-4626"
+          }
+        ]
+      },
+      "outOfAreaTitle": "Live outside the Joplin / Southwest Missouri area?",
+      "outOfAreaBody": "Each Scottish Rite Valley runs RiteCare differently—some run free clinics or university labs (St. Louis, KC, Columbia, Kirksville, Hannibal, St. Joseph, Warrensburg), while the Valley of Joplin provides direct financial help in Southwest & South-Central Missouri.",
+      "moLocationsLinkText": "Find All 8 Missouri RiteCare Programs",
+      "moLocationsUrl": "https://www.moritecare.org/locations/",
+      "nationalLinkText": "Find Programs Outside Missouri (Southern Jurisdiction)",
+      "nationalUrl": "https://scottishrite.org/philanthropy/ritecare/ritecare-srclp/",
+      "disclaimer": "Educational navigation only by Valley of Joplin Scottish Rite Care, Inc. (501(c)(3)). This page is not medical or legal advice. Always talk with your child's doctor, audiologist, or speech-language pathologist.",
+      "switchLangLabel": "Español",
+      "switchLangAria": "Switch language to Spanish",
+      "liveUpdateAnnouncement": "Updated next steps for {age}, {worry}."
+    },
+    "es": {
+      "pageTitle": "Joplin RiteCare — Guía: Por Dónde Empezar",
+      "brandTitle": "Joplin RiteCare",
+      "brandSubtitle": "Guía: Por Dónde Empezar",
+      "introText": "¿Le preocupa el habla, el lenguaje o la audición de su hijo? Toque dos opciones abajo para ver pasos claros y transporte apto para niños y padres en todo Missouri.",
+      "privacyBadge": "100% Privado • Nada de lo que toque se guarda ni se comparte",
+      "step1Label": "1. Edad del Niño",
+      "step2Label": "2. Preocupación Principal",
+      "step3Label": "3. Sus Próximos Pasos",
+      "step3Subtitle": "Su Guía Familiar en Missouri",
+      "ages": [
+        {
+          "id": "0-3",
+          "label": "0–3 Años"
+        },
+        {
+          "id": "3-5",
+          "label": "3–5 Años"
+        },
+        {
+          "id": "6-18",
+          "label": "6–18 Años"
+        }
+      ],
+      "worries": [
+        {
+          "id": "speech",
+          "label": "Habla",
+          "hint": "Hablar con claridad, sonidos o tartamudeo"
+        },
+        {
+          "id": "language",
+          "label": "Lenguaje",
+          "hint": "Entender palabras o expresar ideas"
+        },
+        {
+          "id": "hearing",
+          "label": "Audición",
+          "hint": "Responder a sonidos, oídos o audífonos"
+        }
+      ],
+      "openLinkLabel": "Abrir Recurso",
+      "callLabel": "Llamar",
+      "printButton": "Imprimir Esta Guía",
+      "tipHeader": "Consejo Útil",
+      "hearingCalloutTitle": "Ayuda con el Seguro y Audífonos",
+      "hearingCalloutBody": "MO HealthNet (Medicaid) cubre audífonos para niños menores de 21 años. Si tiene seguro privado por su trabajo, pregúntele a Recursos Humanos: \"¿Nuestro plan sigue la ley de Missouri para audífonos infantiles?\" Si su seguro dice que no, Joplin RiteCare podría ayudarle.",
+      "hearingCalloutLinkText": "Cobertura Infantil MO HealthNet (HCY)",
+      "hearingCalloutLinkUrl": "https://dss.mo.gov/mhd/children",
+      "hearingCalloutPhone": "800-392-2161",
+      "rideJumpLabel": "¿Necesita transporte a las citas? Ver opciones para niños y padres",
+      "transportSection": {
+        "heading": "4. ¿Necesita Transporte a las Citas?",
+        "subtitle": "Opciones de transporte verificadas para niños y padres en las 7 regiones de Missouri—con reglas de sillas de auto y acompañantes.",
+        "toggleShow": "Ver Opciones de Transporte",
+        "toggleHide": "Ocultar Opciones",
+        "familyRulesTitle": "Antes de Viajar con un Niño (Lea Primero)",
+        "familyRules": [
+          "Edades 0–3 (First Steps): Casi todas las visitas de intervención temprana son en su casa o guardería, por lo que normalmente no necesita transporte.",
+          "Edades 3–18 (IEP Escolar): Cuando la terapia del habla, lenguaje o audición está en el IEP de su hijo, el distrito escolar provee el transporte—no MO HealthNet NEMT.",
+          "Sillas de Auto (Car Seats): Casi ningún servicio rural, voluntario o NEMT provee silla de auto. Debe llevar su propia silla aprobada para menores de 4 años o de menos de 40 libras (prohibido en el regazo). Excepción: St. Louis Metro Call-A-Ride provee silla si la pide al reservar.",
+          "Acompañante Adulto: Los menores deben viajar con un adulto en casi todos los servicios médicos y rurales. En MO HealthNet NEMT, un padre DEBE viajar con menores de 17 años y 1 padre viaja GRATIS con cualquier niño menor de 21 años."
+        ],
+        "nemtBadge": "Todo Missouri • MO HealthNet (Medicaid)",
+        "nemtTitle": "Transporte Gratuito o Ayuda de Gasolina (NEMT)",
+        "nemtBody": "Cubre viajes gratis a citas médicas, de audiología y terapia cubiertas por MO HealthNet—o ayuda de gasolina si usted o un amigo maneja. Reserve al menos 3 días antes en línea, con la app MTM Link Member o por teléfono (lunes a viernes, 7 AM–6 PM). Intérpretes gratis y Relay 711 disponibles.",
+        "nemtChildPolicy": "Regla para Niños y Padres: Un padre/tutor DEBE viajar con menores de 17 años, y 1 padre viaja GRATIS con cualquier niño menor de 21 años al solicitarlo. Lleve su propia silla de auto. (El transporte del IEP escolar lo cubre la escuela.)",
+        "nemtLinkText": "Folleto de Transporte NEMT en Español",
+        "nemtUrl": "https://dss.mo.gov/media/pdf/nemt-flyer-spanish",
+        "nemtPlansHeading": "Toque el plan de Medicaid de su hijo para programar:",
+        "nemtPlans": [
+          {
+            "name": "MO HealthNet (Medicaid directo)",
+            "phone": "866-269-5927"
+          },
+          {
+            "name": "Home State Health",
+            "phone": "855-694-4663"
+          },
+          {
+            "name": "Healthy Blue",
+            "phone": "888-597-1193"
+          },
+          {
+            "name": "UnitedHealthcare",
+            "phone": "844-529-1801"
+          },
+          {
+            "name": "Show Me Healthy Kids",
+            "phone": "877-236-1020"
+          }
+        ],
+        "nemtComplaintNote": "¿El transporte lleva más de 15 min de retraso? Llame a MTM al 866-269-5944 (TTY: 711). Para quejas, llame a MTM 'We Care' al 866-436-0457.",
+        "regionPrompt": "Elija su región de Missouri para ver opciones locales de transporte:",
+        "childRuleLabel": "Regla para Niños y Padres:",
+        "regions": [
+          {
+            "id": "southwest",
+            "label": "Suroeste de MO",
+            "counties": "Joplin, Carthage, Springfield y Branson (Jasper, Newton, Barton, McDonald, Greene, Christian, Taney, Stone, Barry, Lawrence, Dade, Webster, Polk, Dallas, Wright, Douglas, Ozark)",
+            "providers": [
+              {
+                "badge": "Barton • Jasper • Newton • McDonald",
+                "name": "Community Action Ride System (CARS)",
+                "description": "Viajes gratuitos con conductores voluntarios a citas médicas en Barton, Jasper, Newton y McDonald—no necesita Medicaid. Regístrese por teléfono en 1 minuto al menos 48 horas antes.",
+                "childPolicy": "Los menores DEBEN viajar acompañados por un padre o adulto. Lleve su propia silla de auto. Los vehículos no tienen acceso para silla de ruedas.",
+                "url": "https://www.escswa.org/cars/",
+                "linkText": "Información de CARS (ESC)",
+                "phone": "417-438-2925",
+                "note": "Horario: lunes a viernes 8 AM–5 PM (se recomienda avisar con 48 horas; sujeto a disponibilidad)."
+              },
+              {
+                "badge": "Rural Suroeste y Rutas Express",
+                "name": "OATS Transit — Región Suroeste",
+                "description": "Autobuses rurales accesibles para silla de ruedas para todas las edades, con rutas Express hacia Springfield o Joplin desde Branson/Taney, Stone, Barry, McDonald y Newton.",
+                "childPolicy": "Todas las edades. Niños menores de 40 libras DEBEN viajar en silla de auto aprobada provista por los padres (prohibido viajar en el regazo).",
+                "url": "https://www.oatstransit.org/southwest-mo-express",
+                "linkText": "Rutas Express y Horarios OATS",
+                "phone": "417-887-9272",
+                "note": "Sin costo: 800-770-6287 (lunes a viernes, 7 AM–2 PM). Reserve 48 horas antes; pago recargado ($10 mín., sin efectivo en el autobús)."
+              },
+              {
+                "badge": "Área Metropolitana de Joplin",
+                "name": "Joplin Transit — FLEX (antes MAPS) y LINK",
+                "description": "Transporte económico puerta a puerta accesible para silla de ruedas (FLEX) y autobuses de ruta fija LINK dentro de Joplin.",
+                "childPolicy": "Lleve una silla de auto aprobada para niños pequeños en camionetas FLEX; se requiere supervisión de un adulto.",
+                "url": "https://www.joplinmo.gov/roads-transportation/public-transit/flex-service-formerly-maps-metro-area-paratransit-system",
+                "linkText": "Información de Joplin FLEX",
+                "phone": "417-626-8607",
+                "note": "Llame al despacho para registrarse y programar viajes FLEX."
+              },
+              {
+                "badge": "Ciudad de Springfield",
+                "name": "City Utilities Transit (The Bus) y Access Express",
+                "description": "Autobuses urbanos en Springfield y servicio puerta a puerta ADA Access Express ($2 por trayecto) para pasajeros elegibles con discapacidades.",
+                "childPolicy": "Autobuses: Menores de 5 años viajan GRATIS con un adulto; edades 5–18 pagan $1 ($2 pase diario). Access Express: DEBE reservar asiento para cada padre/acompañante y niño al llamar; nadie sin reserva puede abordar.",
+                "url": "https://www.cutransit.net/spanish/",
+                "linkText": "Información de CU Transit en Español",
+                "phone": "417-831-8711",
+                "note": "Reservas Access Express: 417-831-8711. Atención general del autobús: 417-831-8782."
+              },
+              {
+                "badge": "Polk • Dallas • Cedar • Vernon y Norte",
+                "name": "New Growth Transit",
+                "description": "Viajes médicos gratuitos con voluntarios para residentes sin Medicaid en condados rurales del centro-oeste—incluyendo viajes a Springfield o Joplin. (Con Medicaid, reserve en MTM al 866-269-5927.)",
+                "childPolicy": "Un adulto debe acompañar a menores y llevar silla de auto aprobada para niños pequeños. Llame 48 horas antes.",
+                "url": "https://www.newgrowthmo.org/transit",
+                "linkText": "New Growth Transit",
+                "phone": "417-283-7991",
+                "note": "Horario: lunes a viernes, 8 AM–4 PM."
+              }
+            ]
+          },
+          {
+            "id": "kc-west",
+            "label": "Kansas City y Centro-Oeste",
+            "counties": "Área de KC, Independence, Warrensburg y Sedalia (Jackson, Clay, Platte, Cass, Johnson, Pettis, Lafayette, Saline, Henry, Benton, Bates, Vernon, St. Clair, Cedar, Hickory)",
+            "providers": [
+              {
+                "badge": "Área de Kansas City e Independence",
+                "name": "RideKC Bus, RideKC Freedom e IRIS",
+                "description": "Autobuses metropolitanos ($2 viaje / máximo $4 al día; pago sin contacto o app RideKC GO—sin efectivo en el autobús), paratránsito ADA RideKC Freedom y servicio IRIS ($5).",
+                "childPolicy": "RideKC: Menores de 5 años GRATIS; edades 6–18 y programas por ingresos pagan MITAD ($1). Miembros de RideKC Freedom viajan GRATIS en autobús. IRIS: Menores de 11 años requieren acompañante de 12+ y menores de 7 años requieren silla de auto.",
+                "url": "https://ridekc.org/fares-passes/",
+                "linkText": "Tarifas y Rutas RideKC",
+                "phone": "816-221-0660",
+                "note": "Reservas/elegibilidad RideKC Freedom (atención en español): 816-842-9070."
+              },
+              {
+                "badge": "Citas Pediátricas Especializadas (KC)",
+                "name": "Trabajo Social Médico — Children's Mercy",
+                "description": "Si su hijo tiene cita en Children's Mercy (audiología, habla o clínica RiteCare de KC), los trabajadores sociales ayudan a buscar apoyo de transporte.",
+                "childPolicy": "Diseñado para pacientes pediátricos y padres—línea telefónica 24/7 para apoyo de transporte, hospedaje y recursos familiares.",
+                "url": "https://www.childrensmercy.org/your-visit/family-support-and-resources/social-work/medical-social-work-services/",
+                "linkText": "Trabajo Social Children's Mercy",
+                "phone": "816-234-3670",
+                "note": "Disponible 24/7; llame antes de su cita médica."
+              },
+              {
+                "badge": "Warrensburg • Sedalia • Rural Centro-Oeste",
+                "name": "OATS Transit — Región Midwest",
+                "description": "Autobuses rurales accesibles para todas las edades en Bates, Benton, Henry, Hickory, Johnson, Lafayette, Pettis, Saline, St. Clair y Vernon.",
+                "childPolicy": "Todas las edades. Niños menores de 40 libras DEBEN viajar en silla de auto aprobada provista por los padres (prohibido en el regazo).",
+                "url": "https://www.oatstransit.org/schedules",
+                "linkText": "Horarios por Condado OATS",
+                "phone": "660-827-2611",
+                "note": "Sin costo: 800-276-6287. Reserve al menos un día antes; pago recargado ($10 mín., sin efectivo)."
+              },
+              {
+                "badge": "12 Condados Rurales del Centro-Oeste",
+                "name": "New Growth Transit",
+                "description": "Viajes médicos gratuitos con voluntarios para residentes sin Medicaid en Bates, Benton, Cedar, Henry, Hickory, St. Clair, Vernon y condados cercanos. (Con Medicaid, llame a MTM al 866-269-5927.)",
+                "childPolicy": "Un adulto debe acompañar a menores y llevar silla de auto aprobada para niños pequeños. Llame 48 horas antes.",
+                "url": "https://www.newgrowthmo.org/transit",
+                "linkText": "New Growth Transit",
+                "phone": "417-283-7991",
+                "note": "Horario: lunes a viernes, 8 AM–4 PM."
+              }
+            ]
+          },
+          {
+            "id": "northwest",
+            "label": "Noroeste de MO",
+            "counties": "St. Joseph, Maryville, Chillicothe y Trenton (Buchanan, Andrew, Atchison, Holt, Nodaway, Worth, Gentry, DeKalb, Clinton, Caldwell, Daviess, Harrison, Mercer, Grundy, Livingston, Carroll, Ray)",
+            "providers": [
+              {
+                "badge": "Ciudad de St. Joseph",
+                "name": "St. Joseph Transit (Go St. Joe)",
+                "description": "Autobuses urbanos económicos ($0.50 adulto) con opción de desvío de ruta en St. Joseph.",
+                "childPolicy": "Menores de 6 años viajan GRATIS (límite 2 por pasaje pagado); jóvenes de 6–18 pagan $0.40. Menores de 9 DEBEN viajar con alguien de 12+. Acompañante de cuidado personal viaja GRATIS.",
+                "url": "https://www.stjosephmo.gov/404/Fares",
+                "linkText": "Tarifas de St. Joseph Transit",
+                "phone": "816-233-6700",
+                "note": "Se requiere cambio exacto o usar la app Token Transit."
+              },
+              {
+                "badge": "Rural Noroeste e Interurbano",
+                "name": "OATS Transit — Región Noroeste",
+                "description": "Autobuses rurales e interurbanos accesibles para todas las edades en el noroeste de Missouri (incluyendo viajes a St. Joseph y KC).",
+                "childPolicy": "Todas las edades. Niños menores de 40 libras DEBEN viajar en silla de auto aprobada provista por los padres (prohibido en el regazo).",
+                "url": "https://www.oatstransit.org/schedules",
+                "linkText": "Horarios por Condado OATS",
+                "phone": "816-279-3131",
+                "note": "Ayuda general OATS: 888-875-6287. Pago recargado por adelantado ($10 mín.)."
+              }
+            ]
+          },
+          {
+            "id": "central",
+            "label": "Centro / Mid-MO",
+            "counties": "Columbia, Jefferson City, Lake of the Ozarks, Lebanon y Waynesville (Boone, Cole, Callaway, Camden, Cooper, Gasconade, Howard, Laclede, Maries, Miller, Moniteau, Morgan, Osage, Pulaski)",
+            "providers": [
+              {
+                "badge": "Ciudad de Columbia • 100% GRATIS",
+                "name": "Go COMO (Tránsito y Paratránsito de Columbia)",
+                "description": "Autobuses en Columbia y paratránsito puerta a puerta para pasajeros certificados—ideal para MU Health Care y MU Combs Preschool.",
+                "childPolicy": "100% GRATUITO para todas las edades en autobuses y paratránsito elegible. Familias con niños pequeños pueden abordar por la puerta delantera; lleve silla de auto en camionetas.",
+                "url": "https://www.gocomotransit.com/riderguide/",
+                "linkText": "Guía Go COMO",
+                "phone": "573-874-2489",
+                "note": "Lunes a viernes 6:25 AM–6:40 PM, sábados 10 AM–6:40 PM. Atención telefónica en otros idiomas."
+              },
+              {
+                "badge": "Área de Jefferson City",
+                "name": "JEFFTRAN y Handi-Wheels",
+                "description": "Autobuses urbanos ($1.50 cambio exacto, trasbordos gratis) y paratránsito ADA Handi-Wheels en Jefferson City.",
+                "childPolicy": "Autobuses JEFFTRAN: Menores de 6 años GRATIS acompañados por un adulto. Paratránsito Handi-Wheels: Menores de 5 años GRATIS; todos los niños DEBEN ir acompañados por un adulto.",
+                "url": "https://www.jeffersoncitymo.gov/government/transit/fares.php",
+                "linkText": "Tarifas de JEFFTRAN",
+                "phone": "573-634-6477",
+                "note": "Despacho lunes a viernes, 8 AM–5:30 PM. Coordinador ADA: 573-634-6570."
+              },
+              {
+                "badge": "14 Condados Rurales del Centro",
+                "name": "OATS Transit — Región Centro de Missouri",
+                "description": "Transporte rural accesible para todas las edades en Boone, Cole, Callaway, Camden, Laclede (Lebanon), Pulaski (Waynesville), Miller, Morgan y condados vecinos.",
+                "childPolicy": "Todas las edades. Niños menores de 40 libras DEBEN viajar en silla de auto aprobada provista por los padres (prohibido en el regazo).",
+                "url": "https://www.oatstransit.org/schedules",
+                "linkText": "Horarios por Condado OATS",
+                "phone": "800-269-6287",
+                "note": "Oficina local Mid-MO: 573-449-3789 (lunes a viernes, 8 AM–4 PM). Pago recargado ($10 mín.)."
+              }
+            ]
+          },
+          {
+            "id": "northeast",
+            "label": "Noreste de MO",
+            "counties": "Kirksville, Hannibal, Moberly, Macon y Mexico (Adair, Audrain, Clark, Knox, Lewis, Lincoln, Macon, Marion, Monroe, Montgomery, Pike, Ralls, Randolph, Schuyler, Scotland, Shelby, Warren)",
+            "providers": [
+              {
+                "badge": "Kirksville y Radio de 15 Millas",
+                "name": "Kirk-Tran (Operado por OATS)",
+                "description": "Transporte punto a punto bajo reserva y ruta fija cada hora en Kirksville (incluye Truman State RiteCare Literacy Lab y Depto. de Salud de Adair).",
+                "childPolicy": "Niños menores de 12 años viajan GRATIS acompañados por un padre o tutor ($3 en ciudad / $4 hasta 15 millas para el adulto). Lleve silla de auto para niños menores de 40 libras.",
+                "url": "https://kirksvillecity.com/p/kirk-tran",
+                "linkText": "Horarios de Kirk-Tran",
+                "phone": "800-654-6287",
+                "note": "Reserve el día anterior (lunes a viernes, 6 AM–6 PM). Se requiere cambio exacto."
+              },
+              {
+                "badge": "17 Condados Rurales del Noreste",
+                "name": "OATS Transit — Región Noreste",
+                "description": "Autobuses rurales e interurbanos accesibles para todas las edades en Hannibal/Marion, Moberly/Randolph, Macon, Audrain, Pike, Lincoln y condados vecinos.",
+                "childPolicy": "Todas las edades. Niños menores de 40 libras DEBEN viajar en silla de auto aprobada provista por los padres (prohibido en el regazo).",
+                "url": "https://www.oatstransit.org/schedules",
+                "linkText": "Horarios por Condado OATS",
+                "phone": "660-415-0901",
+                "note": "Ayuda general OATS: 888-875-6287. Pago recargado por adelantado ($10 mín.)."
+              }
+            ]
+          },
+          {
+            "id": "stl-east",
+            "label": "St. Louis y Centro-Este",
+            "counties": "Ciudad y Condado de St. Louis, St. Charles, Jefferson y Franklin",
+            "providers": [
+              {
+                "badge": "St. Louis • Call-A-Ride Provee Silla de Auto",
+                "name": "Metro Transit (MetroBus, MetroLink, Call-A-Ride y Via)",
+                "description": "MetroBus y MetroLink en St. Louis, microtránsito público Via Metro STL en zonas designadas y paratránsito puerta a puerta ADA Call-A-Ride.",
+                "childPolicy": "MetroBus/Link: ≤4 años GRATIS; 5–12 mitad de precio. Call-A-Ride: Niños pagan tarifa regular a cualquier edad, DEBEN ir supervisados por un adulto, acompañante de cuidado viaja GRATIS, y Call-A-Ride PROVEE silla de auto para ≤4 años o <40 libras—¡pídala al reservar! Via STL: Menores de 13 deben ir con un padre/tutor.",
+                "url": "https://www.metrostlouis.org/metro-call-a-ride/rider-guide/",
+                "linkText": "Guía Metro y Call-A-Ride",
+                "phone": "314-231-2345",
+                "note": "Reservas Call-A-Ride: 314-982-1505 (Opc. 3); elegibilidad: 314-982-1510. Texto: 314-207-9786."
+              },
+              {
+                "badge": "Citas Pediátricas Especializadas (St. Louis)",
+                "name": "Trabajo Social — St. Louis Children's Hospital",
+                "description": "Si su hijo asiste a St. Louis Children's Hospital (audiología, otorrinolaringología o habla), los trabajadores sociales ayudan con recursos o apoyo financiero de transporte.",
+                "childPolicy": "Dedicado a pacientes pediátricos y familias—pida hablar con trabajo social sobre ayuda para transporte a citas.",
+                "url": "https://www.stlouischildrens.org/conditions-treatments/social-work-and-chaplaincy/faq",
+                "linkText": "Preguntas de Trabajo Social SLCH",
+                "phone": "314-454-5437",
+                "note": "Citas y conexión con apoyo familiar: 314-454-5437."
+              },
+              {
+                "badge": "Franklin • Jefferson • St. Charles • Cond. St. Louis",
+                "name": "OATS Transit — Región Mideast",
+                "description": "Transporte público rural y suburbano accesible para todas las edades en condados fuera de la red de Metro.",
+                "childPolicy": "Todas las edades. Niños menores de 40 libras DEBEN viajar en silla de auto aprobada provista por los padres (prohibido en el regazo).",
+                "url": "https://www.oatstransit.org/schedules",
+                "linkText": "Horarios por Condado OATS",
+                "phone": "314-888-6720",
+                "note": "Ayuda general OATS: 888-875-6287. Pago recargado por adelantado ($10 mín.)."
+              }
+            ]
+          },
+          {
+            "id": "south-southeast",
+            "label": "Centro-Sur y Sureste de MO",
+            "counties": "Rolla, West Plains, Poplar Bluff, Farmington, Cape Girardeau y Bootheel (Phelps, Dent, Texas, Howell, Shannon, Oregon, Butler, St. Francois, Madison, Cape Girardeau, Perry, Ste. Genevieve, Scott, Bootheel)",
+            "providers": [
+              {
+                "badge": "22 Condados del Centro-Sur y Sureste",
+                "name": "SMTS (Southeast Missouri Transportation Service)",
+                "description": "Transporte puerta a puerta accesible para silla de ruedas para todas las edades, rutas locales Connect (Rolla/Farmington) y viajes médicos a Springfield, Columbia y St. Louis.",
+                "childPolicy": "Menores de 16 años DEBEN viajar con un padre/tutor. Menores de 4 años O de menos de 40 libras DEBEN usar silla de auto provista por los padres (PROHIBIDO en el regazo, sin excepciones). Menores de 5 años viajan GRATIS en rutas fijas.",
+                "url": "https://ridesmts.org/service-options/",
+                "linkText": "Servicios y Horarios SMTS",
+                "phone": "800-273-0646",
+                "note": "Despacho local: Rolla/Phelps 573-364-7687 (larga distancia 573-729-3133); Howell/Texas 833-838-6786. Relay MO TTY: 800-735-2966."
+              },
+              {
+                "badge": "Condado de Cape Girardeau",
+                "name": "Cape Girardeau County Transit Authority (CGCTA)",
+                "description": "Autobús de ruta fija gratuito dentro de la ciudad de Cape Girardeau, además de transporte bajo demanda y paratránsito ADA en todo el condado.",
+                "childPolicy": "Abierto a todas las edades; acompañante de cuidado personal viaja GRATIS en paratránsito ADA. Lleve silla de auto aprobada para niños pequeños.",
+                "url": "https://www.cgcta.com/",
+                "linkText": "Rutas y Viajes CGCTA",
+                "phone": "573-335-5533",
+                "note": "Reserve con anticipación (lunes a viernes, 8 AM–4:30 PM)."
+              },
+              {
+                "badge": "Condado de Scott • Sikeston / Bootheel",
+                "name": "Scott County Transit System (SCTS)",
+                "description": "Transporte público sin fines de lucro bajo demanda y ruta fija para familias del condado de Scott y Sikeston.",
+                "childPolicy": "Abierto a todas las edades (tarifas reducidas para menores de 15 años); se permite equipo médico a bordo. Lleve silla de auto aprobada para niños pequeños.",
+                "url": "https://scottcountytransitsystem.org/",
+                "linkText": "Información Scott County Transit",
+                "phone": "573-472-3030",
+                "note": "Llame con anticipación para reservar; Relay 711 disponible."
+              }
+            ]
+          }
+        ],
+        "statewideBadge": "Todos los Condados de Missouri",
+        "statewideTitle": "¿Aún Necesita Transporte o Ayuda de Gasolina?",
+        "statewideBody": "Busque todos los servicios de transporte en su condado, o llame al 2-1-1 para vales de gasolina y apoyo comunitario.",
+        "statewideOptions": [
+          {
+            "name": "Directorio MO Rides",
+            "note": "Busque autobuses, voluntarios y transporte médico por condado en todo Missouri.",
+            "url": "https://morides.org/",
+            "linkText": "Buscar en MO Rides",
+            "phone": "844-836-7433"
+          },
+          {
+            "name": "United Way 2-1-1 Missouri",
+            "note": "Línea confidencial gratuita 24/7 para ayuda con gasolina, transporte local y apoyo familiar (o marque 211).",
+            "url": "https://www.211helps.org/",
+            "linkText": "Visitar 211 Missouri",
+            "phone": "800-427-4626"
+          }
+        ]
+      },
+      "outOfAreaTitle": "¿Vive fuera de la zona de Joplin / Suroeste de Missouri?",
+      "outOfAreaBody": "Cada Valle del Rito Escocés opera RiteCare de forma diferente: algunos tienen clínicas gratuitas o laboratorios universitarios (St. Louis, KC, Columbia, Kirksville, Hannibal, St. Joseph, Warrensburg), y el Valle de Joplin ofrece ayuda financiera directa en el suroeste y centro-sur de Missouri.",
+      "moLocationsLinkText": "Ver los 8 Programas RiteCare en Missouri",
+      "moLocationsUrl": "https://www.moritecare.org/locations/",
+      "nationalLinkText": "Ver Programas Fuera de Missouri (EE. UU.)",
+      "nationalUrl": "https://scottishrite.org/philanthropy/ritecare/ritecare-srclp/",
+      "disclaimer": "Guía educativa solamente por Valley of Joplin Scottish Rite Care, Inc. (501(c)(3)). Esta página no es consejo médico ni legal. Hable siempre con el médico, audiólogo o terapeuta del habla de su hijo.",
+      "switchLangLabel": "English",
+      "switchLangAria": "Cambiar el idioma a inglés",
+      "liveUpdateAnnouncement": "Pasos actualizados para {age}, {worry}."
+    }
+  },
+  "resources": {
+    "cdc_milestones": {
+      "en": {
+        "stepBadge": "Step 1 • Check & Share",
+        "title": "CDC Milestone Checklist",
+        "description": "See what most children do at your child's age. Bring your notes to your family doctor or pediatrician.",
+        "url": "https://www.cdc.gov/act-early/milestones/index.html"
+      },
+      "es": {
+        "stepBadge": "Paso 1 • Revisar y Compartir",
+        "title": "Indicadores del Desarrollo (CDC)",
+        "description": "Vea lo que la mayoría de los niños hacen a esta edad. Lleve sus notas al médico de su hijo.",
+        "url": "https://www.cdc.gov/act-early/es/milestones/index.html"
+      }
+    },
+    "asha_milestones_0_5": {
+      "en": {
+        "stepBadge": "Step 1 • Check & Share",
+        "title": "ASHA Speech & Language Guide",
+        "description": "Simple age-by-age charts from speech and hearing experts to help you talk with your child's doctor.",
+        "url": "https://www.asha.org/public/developmental-milestones/communication-milestones/"
+      },
+      "es": {
+        "stepBadge": "Paso 1 • Revisar y Compartir",
+        "title": "Guía de Habla y Lenguaje (ASHA)",
+        "description": "Información clara en español sobre el habla y el lenguaje para compartir con el médico de su hijo.",
+        "url": "https://www.asha.org/public/espanol/"
+      }
+    },
+    "asha_school_age": {
+      "en": {
+        "stepBadge": "Step 1 • Talk With Your Doctor",
+        "title": "ASHA School-Age Communication Guide",
+        "description": "Learn what to watch for in grade school and beyond. Ask your child's doctor for a hearing check and speech referral.",
+        "url": "https://www.asha.org/public/speech/development/"
+      },
+      "es": {
+        "stepBadge": "Paso 1 • Hable con el Médico",
+        "title": "Recursos de Comunicación en Español (ASHA)",
+        "description": "Guías para familias sobre el habla, el lenguaje y la lectura. Pida al médico una revisión de audición y habla.",
+        "url": "https://www.asha.org/public/espanol/"
+      }
+    },
+    "asha_hearing": {
+      "en": {
+        "stepBadge": "Step 1 • Check Hearing Signs",
+        "title": "ASHA Childhood Hearing Guide",
+        "description": "See signs of hearing loss and ask your child's doctor for a full check with a pediatric audiologist—even if ear infections are common.",
+        "url": "https://www.asha.org/siteassets/ais/ais-hearing-loss-childhood.pdf"
+      },
+      "es": {
+        "stepBadge": "Paso 1 • Revisar Señales de Audición",
+        "title": "Guía de Audición Infantil (ASHA)",
+        "description": "Conozca las señales de pérdida auditiva en niños y pida al médico una evaluación con un audiólogo pediátrico.",
+        "url": "https://www.asha.org/public/espanol/"
+      }
+    },
+    "mo_first_steps": {
+      "en": {
+        "stepBadge": "Step 2 • Free State Evaluation (Ages 0–3)",
+        "title": "Missouri First Steps",
+        "description": "Free evaluation for babies and toddlers under age 3—delivered in your home or childcare, so no travel is usually needed. Parents can refer directly without a doctor's referral.",
+        "url": "https://dese.mo.gov/childhood/early-intervention/first-steps/how-to-make-referral",
+        "phone": "866-583-2392",
+        "phoneNote": "Press Ext. 3 for your local Missouri office"
+      },
+      "es": {
+        "stepBadge": "Paso 2 • Evaluación Gratuita (0–3 Años)",
+        "title": "Missouri First Steps (Primeros Pasos)",
+        "description": "Evaluación gratuita para menores de 3 años—en su hogar o guardería, sin tener que viajar. Los padres pueden llamar directamente sin orden médica.",
+        "url": "https://dese.mo.gov/childhood/early-intervention/first-steps/forms-available-other-languages",
+        "phone": "866-583-2392",
+        "phoneNote": "Marque Ext. 3 (solicite intérprete en español)"
+      }
+    },
+    "mpact_preschool": {
+      "en": {
+        "stepBadge": "Step 2 • Free School Evaluation (Ages 3–5)",
+        "title": "Free Public School Evaluation (MPACT Guide)",
+        "description": "Your local Missouri public school district must evaluate children ages 3–5 for free—even before kindergarten—and can provide IEP transportation if needed. Put your request in writing.",
+        "url": "https://www.missouriparentsact.org/school-age-services/iep-individual-educating-plan-evaluation/",
+        "phone": "800-743-7634",
+        "phoneNote": "Free statewide Missouri parent help line"
+      },
+      "es": {
+        "stepBadge": "Paso 2 • Evaluación Escolar Gratuita (3–5 Años)",
+        "title": "Evaluación Escolar Gratuita (Guía MPACT)",
+        "description": "Su distrito escolar público evalúa gratis desde los 3 años (antes del kínder) y puede incluir transporte en el IEP si se necesita. Pídalo por escrito.",
+        "url": "https://www.missouriparentsact.org/welcome-to-missouri-parents-act-in-spanish/",
+        "phone": "800-743-7634",
+        "phoneNote": "Línea gratuita de ayuda para padres en todo Missouri"
+      }
+    },
+    "mpact_school_age": {
+      "en": {
+        "stepBadge": "Step 2 • Free School Evaluation (Ages 6–18)",
+        "title": "Request a School IEP / 504 Evaluation (MPACT)",
+        "description": "Ask your school principal or special education office in writing for a free speech, language, or hearing evaluation (and IEP transportation if services require travel).",
+        "url": "https://www.missouriparentsact.org/school-age-services/iep-individual-educating-plan-evaluation/",
+        "phone": "800-743-7634",
+        "phoneNote": "Free statewide Missouri parent help line"
+      },
+      "es": {
+        "stepBadge": "Paso 2 • Evaluación Escolar Gratuita (6–18 Años)",
+        "title": "Pedir Evaluación Escolar IEP / 504 (MPACT)",
+        "description": "Pida por escrito al director de la escuela una evaluación gratuita del habla, lenguaje o audición (y transporte IEP si se requiere).",
+        "url": "https://www.missouriparentsact.org/welcome-to-missouri-parents-act-in-spanish/",
+        "phone": "800-743-7634",
+        "phoneNote": "Línea gratuita de ayuda para padres en todo Missouri"
+      }
+    },
+    "joplin_ritecare": {
+      "en": {
+        "stepBadge": "Step 3 • Financial Help (SW & South-Central MO)",
+        "title": "Apply for Joplin RiteCare Help",
+        "description": "Need help paying for speech therapy, hearing aids, or communication equipment in Southwest or South-Central Missouri? Apply online—or see all 8 Missouri RiteCare locations below.",
+        "url": "https://portal.joplinritecare.org",
+        "phone": "417-623-3219",
+        "phoneNote": "Valley of Joplin RiteCare office",
+        "isPrimary": true
+      },
+      "es": {
+        "stepBadge": "Paso 3 • Ayuda Financiera (Suroeste y Centro-Sur de MO)",
+        "title": "Solicitar Ayuda de Joplin RiteCare",
+        "description": "¿Necesita ayuda para pagar terapia del habla, audífonos o equipo en el suroeste o centro-sur de Missouri? Solicite en línea—o vea los 8 programas RiteCare de Missouri abajo.",
+        "url": "https://portal.joplinritecare.org",
+        "phone": "417-623-3219",
+        "phoneNote": "Oficina de Joplin RiteCare",
+        "isPrimary": true
+      }
+    }
+  },
+  "roadmaps": {
+    "0-3": {
+      "speech": {
+        "cards": [
+          "cdc_milestones",
+          "mo_first_steps",
+          "joplin_ritecare"
+        ],
+        "tip": {
+          "en": "Don't wait to see if they 'grow out of it.' Getting a hearing check is always a smart first step—and First Steps therapy comes right to your home or childcare.",
+          "es": "No espere a ver si 'se le pasa con la edad'. Revisar la audición es un gran primer paso—y First Steps llega directamente a su hogar o guardería."
+        }
+      },
+      "language": {
+        "cards": [
+          "cdc_milestones",
+          "mo_first_steps",
+          "joplin_ritecare"
+        ],
+        "tip": {
+          "en": "Watch both how your child talks AND how they understand simple words, point, or wave. Missouri First Steps helps before age 3 right in your home.",
+          "es": "Observe cómo habla su hijo Y cómo entiende palabras simples, señala o saluda. Missouri First Steps ayuda antes de los 3 años en su propio hogar."
+        }
+      },
+      "hearing": {
+        "cards": [
+          "asha_hearing",
+          "mo_first_steps",
+          "joplin_ritecare"
+        ],
+        "tip": {
+          "en": "If your baby did not pass their hospital newborn hearing screen, call your doctor right away for follow-up testing—even if they seem to hear loud sounds.",
+          "es": "Si su bebé no pasó la prueba de audición al nacer, llame al médico de inmediato para el seguimiento, aunque parezca oír sonidos fuertes."
+        }
+      }
+    },
+    "3-5": {
+      "speech": {
+        "cards": [
+          "asha_milestones_0_5",
+          "mpact_preschool",
+          "joplin_ritecare"
+        ],
+        "tip": {
+          "en": "By age 3, children transition from First Steps to their local public school district. You can ask your school for a free screening even if your child is not enrolled yet.",
+          "es": "A los 3 años, los niños pasan de First Steps al distrito escolar público local. Puede pedir una evaluación gratuita aunque su hijo aún no asista a la escuela."
+        }
+      },
+      "language": {
+        "cards": [
+          "cdc_milestones",
+          "mpact_preschool",
+          "joplin_ritecare"
+        ],
+        "tip": {
+          "en": "Writing down 3 examples of what is hard for your child at home makes doctor visits and school meetings much easier.",
+          "es": "Anotar 3 ejemplos de lo que le cuesta a su hijo en casa hace que las citas médicas y escolares sean mucho más fáciles."
+        }
+      },
+      "hearing": {
+        "cards": [
+          "asha_hearing",
+          "mpact_preschool",
+          "joplin_ritecare"
+        ],
+        "tip": {
+          "en": "Frequent ear infections can cause temporary hearing trouble that slows down talking. Ask your doctor if a hearing test is needed.",
+          "es": "Las infecciones de oído frecuentes pueden causar problemas temporales de audición que retrasan el habla. Pregunte al médico si necesita una prueba."
+        }
+      }
+    },
+    "6-18": {
+      "speech": {
+        "cards": [
+          "asha_school_age",
+          "mpact_school_age",
+          "joplin_ritecare"
+        ],
+        "tip": {
+          "en": "A verbal chat with a teacher does not start the official evaluation clock. Always send a short email or dated letter asking for an evaluation.",
+          "es": "Hablar en persona con un maestro no inicia el plazo oficial de evaluación. Envíe siempre un correo o una carta con fecha pidiendo la evaluación."
+        }
+      },
+      "language": {
+        "cards": [
+          "asha_school_age",
+          "mpact_school_age",
+          "joplin_ritecare"
+        ],
+        "tip": {
+          "en": "Language challenges in older kids often show up as trouble following multi-step directions, reading, or finding the right words.",
+          "es": "Las dificultades del lenguaje en niños mayores suelen notarse al seguir instrucciones de varios pasos, leer o encontrar las palabras correctas."
+        }
+      },
+      "hearing": {
+        "cards": [
+          "asha_hearing",
+          "mpact_school_age",
+          "joplin_ritecare"
+        ],
+        "tip": {
+          "en": "School screenings can miss mild hearing loss. If your child turns up the TV or asks 'what?' often, ask your doctor for a full audiology check.",
+          "es": "Las pruebas escolares pueden pasar por alto pérdidas leves. Si su hijo sube mucho la TV o pregunta '¿qué?' seguido, pida una prueba completa de audición."
+        }
+      }
+    }
+  }
+}

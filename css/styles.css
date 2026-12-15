@@ -1,0 +1,821 @@
+/* Joplin RiteCare: Where to Start Finder (v1.4)
+ * Mobile-first, WCAG 2.1 AA high-contrast, zero external dependencies
+ */
+
+:root {
+  --navy-dark: #10324a;
+  --navy: #164463;
+  --navy-light: #20587d;
+  --teal: #2e7d82;
+  --teal-hover: #236468;
+  --teal-soft: #e6f3f3;
+  --teal-border: #8bc1c3;
+  --slate-soft: #eef4f7;
+  --amber-bg: #fffaf0;
+  --amber-border: #c99a42;
+  --amber-text: #6b4407;
+  --bg-page: #f4f2eb;
+  --bg-card: #ffffff;
+  --bg-panel: #fbfaf6;
+  --text-main: #132533;
+  --text-muted: #425766;
+  --border-subtle: #d8e1e4;
+  --focus-ring: #d97706;
+  --shadow-sm: 0 2px 8px rgba(16, 50, 74, 0.08);
+  --shadow-md: 0 6px 20px rgba(16, 50, 74, 0.12);
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-pill: 999px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  color: var(--text-main);
+  background-color: var(--bg-page);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.app-shell {
+  max-width: 600px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background-color: var(--bg-panel);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.app-header {
+  background: linear-gradient(160deg, var(--navy-dark) 0%, var(--navy) 65%, var(--navy-light) 100%);
+  color: #ffffff;
+  padding: 1.25rem 1.25rem 1.1rem;
+}
+
+.header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.brand-logo {
+  flex-shrink: 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+.brand-title {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 1.2;
+}
+
+.brand-subtitle {
+  margin: 0.1rem 0 0;
+  font-size: 0.9rem;
+  color: #cfe7e8;
+  font-weight: 500;
+}
+
+.lang-toggle {
+  min-height: 44px;
+  min-width: 88px;
+  padding: 0.45rem 0.9rem;
+  border-radius: var(--radius-pill);
+  border: 2px solid #9fd4d6;
+  background-color: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.lang-toggle:hover {
+  background-color: rgba(255, 255, 255, 0.22);
+}
+
+.lang-toggle:active {
+  transform: scale(0.97);
+}
+
+.intro-text {
+  margin: 0.9rem 0 0.75rem;
+  font-size: 0.95rem;
+  color: #f0f7f8;
+}
+
+.privacy-badge {
+  display: inline-block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #e2f5f5;
+  background-color: rgba(10, 31, 46, 0.42);
+  border: 1px solid rgba(159, 212, 214, 0.35);
+  border-radius: var(--radius-sm);
+  padding: 0.35rem 0.65rem;
+}
+
+/* Main Content */
+.app-main {
+  padding: 1.25rem;
+  flex: 1;
+}
+
+.step-section {
+  margin-bottom: 1.25rem;
+}
+
+.step-heading {
+  margin: 0 0 0.65rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--navy-dark);
+}
+
+/* Large thumb-friendly pill buttons (minimum 48px tap target) */
+.pill-group {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.55rem;
+}
+
+/* 2-column grid for 7 Missouri regions (7th item spans cleanly across bottom row) */
+.region-pill-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+}
+
+.region-pill-grid .pill-btn {
+  border-radius: var(--radius-sm);
+  min-height: 46px;
+  font-size: 0.88rem;
+}
+
+.region-pill-grid .pill-btn:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+.pill-btn {
+  min-height: 50px;
+  padding: 0.55rem 0.5rem;
+  border-radius: var(--radius-pill);
+  border: 2px solid var(--teal-border);
+  background-color: var(--bg-card);
+  color: var(--navy-dark);
+  font-size: 0.92rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: center;
+  line-height: 1.25;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.1s ease;
+  box-shadow: 0 1px 3px rgba(16, 50, 74, 0.05);
+}
+
+.pill-btn:hover {
+  background-color: var(--teal-soft);
+  border-color: var(--teal);
+}
+
+.pill-btn:active {
+  transform: scale(0.98);
+}
+
+.pill-btn[aria-checked="true"] {
+  background-color: var(--teal);
+  border-color: var(--teal);
+  color: #ffffff;
+  box-shadow: 0 3px 10px rgba(46, 125, 130, 0.28);
+}
+
+.worry-hint {
+  margin: 0.5rem 0 0;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  min-height: 1.3em;
+}
+
+/* Roadmap & Transportation Panels */
+.roadmap-panel,
+.transport-panel {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.15rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.transport-panel {
+  margin-top: 1.15rem;
+  border-color: var(--teal-border);
+  background-color: #ffffff;
+}
+
+.roadmap-header,
+.transport-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.roadmap-header {
+  margin-bottom: 0.9rem;
+}
+
+.roadmap-header .step-heading,
+.transport-header .step-heading {
+  margin-bottom: 0.15rem;
+}
+
+.roadmap-subtitle {
+  margin: 0;
+  font-size: 0.91rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.print-btn,
+.toggle-btn {
+  min-height: 44px;
+  padding: 0.45rem 0.85rem;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--teal-border);
+  background-color: var(--teal-soft);
+  color: var(--navy-dark);
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.print-btn {
+  border-color: var(--border-subtle);
+  background-color: var(--bg-panel);
+}
+
+.print-btn:hover,
+.toggle-btn:hover {
+  background-color: #d6ecec;
+  border-color: var(--teal);
+}
+
+/* Cards */
+.card-list,
+.transport-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.transport-body {
+  margin-top: 1rem;
+}
+
+.transport-body[hidden] {
+  display: none;
+}
+
+/* Pediatric & Parent Rules Box */
+.family-rules-box {
+  padding: 0.95rem 1rem;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--amber-border);
+  background-color: var(--amber-bg);
+}
+
+.family-rules-title {
+  margin: 0 0 0.45rem;
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--amber-text);
+}
+
+.family-rules-list {
+  margin: 0;
+  padding-left: 1.15rem;
+  font-size: 0.88rem;
+  color: var(--text-main);
+}
+
+.family-rules-list li {
+  margin-bottom: 0.35rem;
+}
+
+.family-rules-list li:last-child {
+  margin-bottom: 0;
+}
+
+/* Per-Card Child & Parent Policy Callout */
+.child-policy-box {
+  margin: 0 0 0.75rem;
+  padding: 0.55rem 0.7rem;
+  border-left: 3.5px solid var(--amber-border);
+  background-color: #fdf8ec;
+  border-radius: 0 6px 6px 0;
+  font-size: 0.86rem;
+  color: var(--text-main);
+}
+
+.child-policy-box strong {
+  color: var(--amber-text);
+}
+
+.resource-card {
+  border: 1.5px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 0.95rem 1rem;
+  background-color: #ffffff;
+  transition: border-color 0.15s ease;
+}
+
+.resource-card.is-primary {
+  border-color: var(--teal);
+  background-color: #f3faf9;
+}
+
+.resource-card.is-transport {
+  background-color: var(--bg-panel);
+  border-color: #c9dcdf;
+}
+
+.card-badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--teal);
+  margin-bottom: 0.25rem;
+}
+
+.card-title {
+  margin: 0 0 0.35rem;
+  font-size: 1.04rem;
+  font-weight: 700;
+  color: var(--navy-dark);
+}
+
+.card-desc {
+  margin: 0 0 0.65rem;
+  font-size: 0.92rem;
+  color: var(--text-main);
+}
+
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  align-items: center;
+}
+
+.action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 0.55rem 1rem;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--navy);
+  background-color: #ffffff;
+  color: var(--navy-dark);
+  font-size: 0.94rem;
+  font-weight: 700;
+  text-decoration: none;
+  flex: 1 1 180px;
+  text-align: center;
+}
+
+.action-btn:hover {
+  background-color: var(--teal-soft);
+}
+
+.resource-card.is-primary .action-btn {
+  background-color: var(--navy);
+  border-color: var(--navy);
+  color: #ffffff;
+}
+
+.resource-card.is-primary .action-btn:hover {
+  background-color: var(--navy-dark);
+}
+
+.phone-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 0.5rem 0.9rem;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--teal-border);
+  background-color: var(--teal-soft);
+  color: var(--navy-dark);
+  font-size: 0.91rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.phone-chip:hover {
+  background-color: #d4ebeb;
+}
+
+.phone-note {
+  margin: 0.5rem 0 0;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+/* Quick-jump Transportation Banner inside Roadmap */
+.ride-jump-wrap {
+  margin-top: 0.95rem;
+}
+
+.ride-jump-btn {
+  width: 100%;
+  min-height: 46px;
+  padding: 0.65rem 0.95rem;
+  border-radius: var(--radius-sm);
+  border: 1.5px dashed var(--teal);
+  background-color: var(--slate-soft);
+  color: var(--navy-dark);
+  font-size: 0.92rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: center;
+}
+
+.ride-jump-btn:hover {
+  background-color: var(--teal-soft);
+}
+
+/* Regional Picker inside Step 4 */
+.region-picker {
+  padding: 0.85rem 0.9rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--slate-soft);
+  border: 1px solid var(--border-subtle);
+}
+
+.region-prompt {
+  margin: 0 0 0.6rem;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--navy-dark);
+}
+
+.region-counties {
+  margin: 0.6rem 0 0;
+  font-size: 0.83rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+/* NEMT Medicaid Plan Tap-to-Call List */
+.plans-heading {
+  margin: 0.85rem 0 0.5rem;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--navy-dark);
+}
+
+.plans-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.plan-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0.45rem 0.65rem;
+  background-color: #ffffff;
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+}
+
+.plan-name {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.plan-call {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+  padding: 0.3rem 0.7rem;
+  border-radius: 8px;
+  background-color: var(--teal-soft);
+  border: 1px solid var(--teal-border);
+  color: var(--navy-dark);
+  font-size: 0.86rem;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.plan-call:hover {
+  background-color: #d4ebeb;
+}
+
+/* Secondary Statewide Ride Options */
+.sub-resource-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.sub-resource-item {
+  background-color: #ffffff;
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  padding: 0.75rem;
+}
+
+.sub-resource-title {
+  margin: 0 0 0.2rem;
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--navy-dark);
+}
+
+.sub-resource-note {
+  margin: 0 0 0.55rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* Tip & Hearing Callout Boxes */
+.tip-box {
+  margin-top: 1rem;
+  padding: 0.85rem 0.95rem;
+  border-left: 4px solid var(--teal);
+  background-color: var(--teal-soft);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+.tip-title {
+  display: block;
+  font-size: 0.88rem;
+  color: var(--navy-dark);
+  margin-bottom: 0.2rem;
+}
+
+.tip-text {
+  margin: 0;
+  font-size: 0.91rem;
+  color: var(--text-main);
+}
+
+.callout-box {
+  margin-top: 0.9rem;
+  padding: 0.95rem;
+  border: 1.5px solid var(--amber-border);
+  background-color: var(--amber-bg);
+  border-radius: var(--radius-sm);
+}
+
+.callout-title {
+  margin: 0 0 0.35rem;
+  font-size: 0.98rem;
+  color: var(--amber-text);
+}
+
+.callout-body {
+  margin: 0 0 0.7rem;
+  font-size: 0.9rem;
+  color: var(--text-main);
+}
+
+.callout-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  align-items: center;
+}
+
+.inline-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.45rem 0.85rem;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--navy);
+  color: var(--navy-dark);
+  background-color: #ffffff;
+  font-size: 0.89rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.inline-link:hover {
+  background-color: var(--teal-soft);
+}
+
+/* Out of Area Safety Valve */
+.out-of-area {
+  margin-top: 1.25rem;
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  background-color: #eef3f5;
+  border: 1px solid var(--border-subtle);
+}
+
+.out-of-area-title {
+  margin: 0 0 0.3rem;
+  font-size: 0.98rem;
+  color: var(--navy-dark);
+}
+
+.out-of-area-body {
+  margin: 0 0 0.7rem;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.out-of-area-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.secondary-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--navy);
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.secondary-link:hover {
+  color: var(--teal-hover);
+}
+
+/* Footer */
+.app-footer {
+  padding: 1rem 1.25rem 1.4rem;
+  border-top: 1px solid var(--border-subtle);
+  background-color: #f3f1ea;
+}
+
+.disclaimer-text {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+.review-stamp {
+  margin: 0.5rem 0 0;
+  font-size: 0.76rem;
+  color: #5b6e7c;
+}
+
+.noscript-banner {
+  max-width: 600px;
+  margin: 1rem auto;
+  padding: 1rem;
+  background-color: #fff3cd;
+  border: 1px solid #d39e00;
+  color: #332200;
+  font-size: 0.95rem;
+}
+
+/* Accessible Focus States */
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+/* Small screen refinement */
+@media (max-width: 420px) {
+  .pill-group,
+  .region-pill-grid {
+    grid-template-columns: 1fr;
+  }
+  .roadmap-header,
+  .transport-header {
+    flex-direction: column;
+  }
+  .plan-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition: none !important;
+  }
+}
+
+/* Clean Print Stylesheet for Exam Room Handouts */
+@media print {
+  body {
+    background: #ffffff;
+  }
+  .app-shell {
+    max-width: 100%;
+    box-shadow: none;
+    background: #ffffff;
+  }
+  .app-header {
+    background: #ffffff !important;
+    color: #000000 !important;
+    border-bottom: 2px solid #143d59;
+    padding: 0 0 0.5rem;
+  }
+  .brand-subtitle,
+  .intro-text,
+  .privacy-badge {
+    color: #222222 !important;
+    background: none !important;
+    border: none !important;
+    padding-left: 0 !important;
+  }
+  .lang-toggle,
+  .print-btn,
+  .toggle-btn,
+  .ride-jump-wrap,
+  .step-section,
+  .region-pill-grid {
+    display: none !important;
+  }
+  .roadmap-panel,
+  .transport-panel {
+    border: none;
+    box-shadow: none;
+    padding: 0.4rem 0;
+  }
+  .resource-card,
+  .sub-resource-item,
+  .family-rules-box {
+    break-inside: avoid;
+    border: 1px solid #999999;
+    margin-bottom: 0.45rem;
+    background: #ffffff !important;
+  }
+  .action-btn::after,
+  .inline-link::after {
+    content: " (" attr(href) ")";
+    font-weight: 400;
+    font-size: 0.78rem;
+    word-break: break-all;
+  }
+  .action-btn,
+  .inline-link {
+    border: none;
+    padding: 0;
+    min-height: auto;
+    color: #000000 !important;
+    background: none !important;
+    text-align: left;
+    justify-content: flex-start;
+  }
+}
