@@ -755,6 +755,14 @@ a:focus-visible {
   }
 }
 
+/* Section 5: While You Wait button alignment */
+#wait-help-link {
+  flex: 0 0 auto;
+  white-space: nowrap;
+  align-self: center;
+  text-decoration: none;
+}
+
 /* Clean Print Stylesheet for Exam Room Handouts */
 @media print {
   body {
@@ -784,7 +792,8 @@ a:focus-visible {
   .toggle-btn,
   .ride-jump-wrap,
   .step-section,
-  .region-pill-grid {
+  .region-pill-grid,
+  #wait-help-link {
     display: none !important;
   }
   .roadmap-panel,
