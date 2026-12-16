@@ -1,6 +1,6 @@
-/* Joplin RiteCare: Where to Start Finder (v1.4)
- * Stateless, client-side navigation engine.
- * Zero cookies, zero storage APIs, zero server transmission.
+/* Joplin RiteCare: Where to Start Finder (v1.5)
+- Stateless, client-side navigation engine.
+- Zero cookies, zero storage APIs, zero server transmission.
  */
 (function () {
   "use strict";
@@ -14,6 +14,21 @@
     "stl-east",
     "south-southeast"
   ];
+
+  var WAIT_HELP_COPY = {
+    en: {
+      heading: "5. While You Wait & School Help",
+      subtitle: "Everyday communication ideas, optional evaluation prep, plain-English school acronyms, Age-3 transition steps, and a zero-PHI school evaluation request starter.",
+      linkText: "Open Guide \u2192",
+      href: "while-you-wait.html"
+    },
+    es: {
+      heading: "5. Mientras espera y ayuda escolar",
+      subtitle: "Ideas diarias de comunicación, preparación opcional para citas, guía de siglas escolares, transición a los 3 años y un borrador privado para solicitar evaluación escolar.",
+      linkText: "Abrir guía \u2192",
+      href: "while-you-wait.html?lang=es"
+    }
+  };
 
   var state = {
     lang: "en",
@@ -227,6 +242,20 @@
     });
   }
 
+  function renderWhileYouWait() {
+    var copy = WAIT_HELP_COPY[state.lang] || WAIT_HELP_COPY.en;
+    var heading = document.getElementById("wait-help-heading");
+    var subtitle = document.getElementById("wait-help-subtitle");
+    var link = document.getElementById("wait-help-link");
+
+    if (heading) heading.textContent = copy.heading;
+    if (subtitle) subtitle.textContent = copy.subtitle;
+    if (link) {
+      link.textContent = copy.linkText;
+      link.setAttribute("href", copy.href);
+    }
+  }
+
   function render(announceUpdate) {
     if (!state.data) return;
     var ui = state.data.ui[state.lang];
@@ -285,6 +314,7 @@
     }
 
     renderTransport(ui);
+    renderWhileYouWait();
 
     document.getElementById("out-of-area-title").textContent = ui.outOfAreaTitle;
     document.getElementById("out-of-area-body").textContent = ui.outOfAreaBody;
