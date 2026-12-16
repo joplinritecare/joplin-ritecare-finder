@@ -393,6 +393,7 @@ footer {
 }
 
 @page {
+  size: letter portrait;
   margin: 0.85in;
 }
 
