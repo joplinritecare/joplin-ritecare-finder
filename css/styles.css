@@ -827,4 +827,18 @@ a:focus-visible {
     text-align: left;
     justify-content: flex-start;
   }
+  /* Pull the 2-line footer back onto Page 2 */
+  .app-footer {
+    padding: 0.45rem 0 0;
+    background: #ffffff;
+  }
+  .out-of-area {
+    margin-top: 0.65rem;
+    padding: 0.65rem 0.75rem;
+  }
+  /* Show the full web address under Section 5 when printed */
+  #wait-help-subtitle::after {
+    content: " (start.joplinritecare.org/while-you-wait.html)";
+    font-weight: 600;
+  }
 }
