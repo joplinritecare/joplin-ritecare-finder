@@ -392,17 +392,55 @@ footer {
   color: var(--muted);
 }
 
+@page {
+  margin: 0.85in;
+}
+
 @media print {
-  body * { visibility: hidden; }
-  #letter-print-area, #letter-print-area * { visibility: visible; }
-  #letter-print-area {
-    position: absolute;
-    left: 0;
-    top: 0;
-    width: 100%;
-    border: none !important;
+  body {
+    background: #ffffff;
+    color: #000000;
+  }
+
+  header,
+  footer,
+  .banner,
+  .tabs,
+  #panel-wait,
+  #panel-prep,
+  #panel-school > .card:not(:first-child),
+  #letter-heading,
+  #letter-intro,
+  .privacy-banner,
+  #letter-form,
+  .letter-bar,
+  .btn-row,
+  .sources {
+    display: none !important;
+  }
+
+  main,
+  .container,
+  #panel-school,
+  #panel-school > .card:first-child {
+    display: block !important;
+    max-width: none !important;
+    margin: 0 !important;
     padding: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+  }
+
+  #letter-print-area {
+    border: none !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: transparent !important;
+    font-family: Georgia, "Times New Roman", serif;
     font-size: 11.5pt;
+    line-height: 1.55;
     color: #000000;
   }
 }
