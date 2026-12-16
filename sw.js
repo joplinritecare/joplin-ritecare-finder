@@ -1,7 +1,7 @@
-/* Joplin RiteCare: Where to Start Finder — Offline Service Worker (v1.5)
+/* Joplin RiteCare: Where to Start Finder — Offline Service Worker (v1.7)
 - Caches static UI assets only. Never stores user selections or personal data.
  */
-const CACHE_NAME = "joplin-ritecare-finder-v1.6";
+const CACHE_NAME = "joplin-ritecare-finder-v1.7";
 const STATIC_ASSETS = [
   "./",
   "./index.html",
