@@ -1,10 +1,11 @@
-/* Joplin RiteCare: Where to Start Finder — Offline Service Worker (v1.4)
- * Caches static UI assets only. Never stores user selections or personal data.
+/* Joplin RiteCare: Where to Start Finder — Offline Service Worker (v1.5)
+- Caches static UI assets only. Never stores user selections or personal data.
  */
-const CACHE_NAME = "joplin-ritecare-finder-v1.4";
+const CACHE_NAME = "joplin-ritecare-finder-v1.5";
 const STATIC_ASSETS = [
   "./",
   "./index.html",
+  "./while-you-wait.html",
   "./css/styles.css",
   "./js/app.js",
   "./data/content.json",
@@ -38,7 +39,7 @@ self.addEventListener("fetch", (event) => {
   if (url.origin !== self.location.origin) return;
 
   event.respondWith(
-    caches.match(event.request).then((cached) => {
+    caches.match(event.request, { ignoreSearch: true }).then((cached) => {
       const networkFetch = fetch(event.request)
         .then((response) => {
           if (response && response.status === 200) {
