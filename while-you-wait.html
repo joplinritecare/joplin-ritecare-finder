@@ -3,13 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#143d59" />
   <title>While You Wait &amp; School Help | Where to Start Finder</title>
   <style>
     :root {
       --bg: #f7f9fc;
       --surface: #ffffff;
-      --primary: #1b4965;
-      --primary-hover: #13354a;
+      --primary: #143d59;
+      --primary-hover: #0e2c40;
       --accent: #2a7f62;
       --accent-soft: #eaf5f0;
       --warn-bg: #fff8e6;
@@ -34,7 +35,7 @@
     header {
       background: var(--primary);
       color: #ffffff;
-      padding: 1.25rem 1rem 1.5rem;
+      padding: 1.15rem 1rem 1.45rem;
     }
 
     .container {
@@ -43,14 +44,33 @@
       padding: 0 1rem;
     }
 
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 0.5rem;
+    }
+
     .back-link {
       display: inline-block;
       color: #d9e8f5;
       text-decoration: none;
       font-size: 0.92rem;
-      margin-bottom: 0.5rem;
     }
     .back-link:hover { text-decoration: underline; color: #ffffff; }
+
+    .lang-toggle {
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      border-radius: 999px;
+      padding: 0.35rem 0.85rem;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-toggle:hover { background: rgba(255, 255, 255, 0.24); }
 
     header h1 {
       margin: 0.15rem 0 0.35rem;
@@ -64,9 +84,7 @@
       font-size: 0.98rem;
     }
 
-    main {
-      padding: 1.25rem 0 3rem;
-    }
+    main { padding: 1.25rem 0 3rem; }
 
     .banner {
       background: var(--warn-bg);
@@ -107,9 +125,7 @@
       cursor: pointer;
       transition: background 0.15s, color 0.15s;
     }
-
     .tab-btn:hover { background: #ebf2f7; }
-
     .tab-btn[aria-selected="true"] {
       background: var(--primary);
       color: #ffffff;
@@ -164,7 +180,6 @@
       font-weight: 600;
       cursor: pointer;
     }
-
     .age-btn.active {
       background: var(--accent);
       color: #ffffff;
@@ -185,7 +200,6 @@
       padding: 0.9rem 1rem;
       background: #fbfdff;
     }
-
     .habit-item strong {
       display: block;
       color: var(--primary);
@@ -234,7 +248,6 @@
       font-size: 0.9rem;
       color: var(--muted);
     }
-
     .sources strong { color: var(--text); }
     .sources ul { margin: 0.35rem 0 0; padding-left: 1.2rem; }
     .sources li { margin-bottom: 0.25rem; }
@@ -281,6 +294,33 @@
       cursor: pointer;
     }
 
+    .letter-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .letter-bar-label {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .letter-lang-btn {
+      background: #eef4f8;
+      color: var(--primary);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.3rem 0.65rem;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .letter-lang-btn:hover { background: #dde9f2; }
+
     .letter-preview {
       background: #fdfdfd;
       border: 1px solid #bcccdc;
@@ -309,13 +349,10 @@
       font-weight: 600;
       cursor: pointer;
     }
-
     .btn-primary { background: var(--primary); color: #ffffff; }
     .btn-primary:hover { background: var(--primary-hover); }
-
     .btn-secondary { background: #e6eff6; color: var(--primary); }
     .btn-secondary:hover { background: #d5e5f2; }
-
     .btn-danger { background: #fcebea; color: #9b1c1c; }
     .btn-danger:hover { background: #f8d7da; }
 
@@ -333,13 +370,11 @@
       margin-bottom: 0.55rem;
       background: #fbfdff;
     }
-
     details.acronym summary {
       font-weight: 600;
       color: var(--primary);
       cursor: pointer;
     }
-
     details.acronym p {
       margin: 0.45rem 0 0;
       font-size: 0.94rem;
@@ -352,7 +387,6 @@
       margin-top: 0.65rem;
       font-size: 0.93rem;
     }
-
     .milestone-table th,
     .milestone-table td {
       text-align: left;
@@ -360,7 +394,6 @@
       border-bottom: 1px solid var(--border);
       vertical-align: top;
     }
-
     .milestone-table th {
       background: #eef4f8;
       color: var(--primary);
@@ -394,15 +427,19 @@
 <body>
   <header>
     <div class="container">
-      <a class="back-link" href="./index.html">&larr; Back to Where to Start Finder</a>
-      <h1>While You Wait &amp; School Help</h1>
-      <p>Practical everyday communication ideas, appointment prep, and public school resources for families.</p>
+      <div class="header-top">
+        <a id="back-link" class="back-link" href="./index.html">&larr; Back to Where to Start Finder</a>
+        <button type="button" id="lang-toggle" class="lang-toggle" aria-label="Switch language to Spanish">Español</button>
+      </div>
+      <h1 id="page-title">While You Wait &amp; School Help</h1>
+      <p id="page-subtitle">Practical everyday communication ideas, appointment prep, and public school resources for families.</p>
     </div>
   </header>
 
   <main class="container">
     <div class="banner" role="note">
-      <strong>General Information Only:</strong> Everything on this page is general, publicly available educational information to help families feel prepared. It is not medical advice, speech therapy, legal advice, or a substitute for an evaluation by a licensed professional.
+      <strong id="banner-strong">General Information Only:</strong>
+      <span id="banner-text">Everything on this page is general, publicly available educational information to help families feel prepared. It is not medical advice, speech therapy, legal advice, or a substitute for an evaluation by a licensed professional.</span>
     </div>
 
     <div class="tabs" role="tablist" aria-label="Resource Sections">
@@ -414,23 +451,23 @@
     <!-- ==================== TAB 1: WHILE YOU WAIT ==================== -->
     <section id="panel-wait" class="tab-panel active" role="tabpanel" aria-labelledby="tab-wait">
       <div class="card">
-        <h2>Everyday Communication Habits</h2>
-        <p class="muted">Waiting for an appointment can feel frustrating. Choose your child's age group below for simple, everyday ways to encourage communication during routines you already do.</p>
+        <h2 id="wait-heading">Everyday Communication Habits</h2>
+        <p id="wait-intro" class="muted"></p>
 
         <div class="age-pills" role="group" aria-label="Select age group">
-          <button type="button" class="age-btn active" data-age="0-3">Ages 0–3 (Early Communicators)</button>
-          <button type="button" class="age-btn" data-age="3-5">Ages 3–5 (Preschoolers)</button>
-          <button type="button" class="age-btn" data-age="school">School-Age Children</button>
+          <button type="button" class="age-btn active" data-age="0-3" id="age-btn-0-3"></button>
+          <button type="button" class="age-btn" data-age="3-5" id="age-btn-3-5"></button>
+          <button type="button" class="age-btn" data-age="school" id="age-btn-school"></button>
         </div>
 
         <ul id="habit-list" class="habit-list"></ul>
 
         <div class="sources">
-          <strong>Learn more from accredited public sources:</strong>
+          <strong id="wait-sources-title"></strong>
           <ul>
-            <li><a href="https://www.asha.org/public/developmental-milestones/" target="_blank" rel="noopener noreferrer">ASHA Developmental Milestones (Birth to 5 Years)</a> — American Speech-Language-Hearing Association</li>
-            <li><a href="https://www.asha.org/public/speech/development/" target="_blank" rel="noopener noreferrer">ASHA Typical Speech &amp; Language Development</a> — Tips for early childhood through elementary school</li>
-            <li><a href="https://www.cdc.gov/act-early/index.html" target="_blank" rel="noopener noreferrer">CDC "Learn the Signs. Act Early."</a> — Free developmental milestone checklists and parent guides</li>
+            <li><a id="src-asha-milestones" href="https://www.asha.org/public/developmental-milestones/" target="_blank" rel="noopener noreferrer"></a></li>
+            <li><a id="src-asha-dev" href="https://www.asha.org/public/speech/development/" target="_blank" rel="noopener noreferrer"></a></li>
+            <li><a id="src-cdc-early" href="https://www.cdc.gov/act-early/index.html" target="_blank" rel="noopener noreferrer"></a></li>
           </ul>
         </div>
       </div>
@@ -439,50 +476,45 @@
     <!-- ==================== TAB 2: EVALUATION PREP ==================== -->
     <section id="panel-prep" class="tab-panel" role="tabpanel" aria-labelledby="tab-prep">
       <div class="card">
-        <h2>Optional Ideas to Help You Prepare</h2>
-        <p class="muted">You do not need to do all of these—use whichever ideas feel helpful for your family. Checkboxes work only on your screen right now and are never saved.</p>
+        <h2 id="prep-heading"></h2>
+        <p id="prep-intro" class="muted"></p>
 
         <ul class="check-list">
           <li>
             <label>
               <input type="checkbox" />
-              <span><strong>Capture a quick home video:</strong> Consider recording one or two short phone videos (30–60 seconds) of your child playing, talking, or interacting at home, since many children are quieter in a new clinic setting.</span>
+              <span><strong id="prep-item-1-title"></strong> <span id="prep-item-1-desc"></span></span>
             </label>
           </li>
           <li>
             <label>
               <input type="checkbox" />
-              <span><strong>Jot down a few examples:</strong> Note 5 to 10 words, sounds, or gestures your child uses regularly—plus any skills they seem to have stopped using.</span>
+              <span><strong id="prep-item-2-title"></strong> <span id="prep-item-2-desc"></span></span>
             </label>
           </li>
           <li>
             <label>
               <input type="checkbox" />
-              <span><strong>Gather helpful background if handy:</strong> Bring ear infection history, newborn hearing screening notes, or any observations shared by daycare or teachers.</span>
+              <span><strong id="prep-item-3-title"></strong> <span id="prep-item-3-desc"></span></span>
             </label>
           </li>
           <li>
             <label>
               <input type="checkbox" />
-              <span><strong>Pack a comfort item:</strong> A favorite small toy or snack can help your child settle in during the visit.</span>
+              <span><strong id="prep-item-4-title"></strong> <span id="prep-item-4-desc"></span></span>
             </label>
           </li>
         </ul>
 
-        <h3>Questions You Might Consider Asking</h3>
-        <p class="muted">Feel free to pick one or two that fit your child's visit:</p>
-        <ul class="question-list">
-          <li>What are one or two simple things we can focus on at home between visits?</li>
-          <li>Based on what you see today, would you recommend checking in with our local school district as well?</li>
-          <li>Should we also consider a hearing check or audiology evaluation?</li>
-          <!-- Optional extra clinician tip slot: Add additional SLP-recommended question(s) here -->
-        </ul>
+        <h3 id="questions-heading"></h3>
+        <p id="questions-intro" class="muted"></p>
+        <ul id="question-list" class="question-list"></ul>
 
         <div class="sources">
-          <strong>Accredited public resources on speech &amp; hearing evaluations:</strong>
+          <strong id="prep-sources-title"></strong>
           <ul>
-            <li><a href="https://www.asha.org/public/speech/development/" target="_blank" rel="noopener noreferrer">ASHA Public Speech, Language &amp; Hearing Resources</a></li>
-            <li><a href="https://www.cdc.gov/act-early/index.html" target="_blank" rel="noopener noreferrer">CDC Learn the Signs. Act Early. — Concerned About Your Child's Development?</a></li>
+            <li><a id="src-prep-asha" href="https://www.asha.org/public/speech/development/" target="_blank" rel="noopener noreferrer"></a></li>
+            <li><a id="src-prep-cdc" href="https://www.cdc.gov/act-early/index.html" target="_blank" rel="noopener noreferrer"></a></li>
           </ul>
         </div>
       </div>
@@ -491,132 +523,138 @@
     <!-- ==================== TAB 3: SCHOOL & AGE-3 HELP ==================== -->
     <section id="panel-school" class="tab-panel" role="tabpanel" aria-labelledby="tab-school">
       <div class="card">
-        <h2>Written School Evaluation Request Starter</h2>
-        <p class="muted">Public school districts offer free speech, language, and hearing evaluations for eligible children starting at age 3—even if your child is not yet enrolled in kindergarten. You can use this optional message starter to reach out to your local school or district special education office.</p>
+        <h2 id="letter-heading"></h2>
+        <p id="letter-intro" class="muted"></p>
 
         <div class="privacy-banner" role="note">
-          <strong>Zero-PHI Privacy Guarantee:</strong> Nothing you type below is saved, tracked, or sent anywhere. It stays strictly on your screen and disappears when you close this tab or click <em>Clear Form</em>. This is a general communication template, not legal advice.
+          <strong id="privacy-strong"></strong>
+          <span id="privacy-text"></span>
         </div>
 
         <form id="letter-form" autocomplete="off">
           <div class="form-grid">
             <div class="field">
-              <label for="parentName">Your Name (Parent / Guardian)</label>
-              <input type="text" id="parentName" placeholder="e.g., Jordan Smith" />
+              <label for="parentName" id="lbl-parentName"></label>
+              <input type="text" id="parentName" />
             </div>
             <div class="field">
-              <label for="childName">Child's Name</label>
-              <input type="text" id="childName" placeholder="e.g., Alex Smith" />
+              <label for="childName" id="lbl-childName"></label>
+              <input type="text" id="childName" />
             </div>
             <div class="field">
-              <label for="childDob">Child's Date of Birth</label>
+              <label for="childDob" id="lbl-childDob"></label>
               <input type="date" id="childDob" />
             </div>
             <div class="field">
-              <label for="schoolDistrict">School District or School Name</label>
-              <input type="text" id="schoolDistrict" placeholder="e.g., Local Public School District" />
+              <label for="schoolDistrict" id="lbl-schoolDistrict"></label>
+              <input type="text" id="schoolDistrict" />
             </div>
             <div class="field">
-              <label for="contactInfo">Best Phone Number or Email</label>
-              <input type="text" id="contactInfo" placeholder="e.g., (555) 123-4567 or email" />
+              <label for="contactInfo" id="lbl-contactInfo"></label>
+              <input type="text" id="contactInfo" />
             </div>
           </div>
 
           <div class="field">
-            <label>Areas you would like the school team to look at (optional):</label>
+            <label id="lbl-concerns"></label>
             <div class="concern-group">
-              <label><input type="checkbox" class="concern-cb" value="speech sounds and clarity" /> Speech sounds / clarity</label>
-              <label><input type="checkbox" class="concern-cb" value="understanding or using words" /> Understanding or using words</label>
-              <label><input type="checkbox" class="concern-cb" value="stuttering or speech fluency" /> Stuttering / fluency</label>
-              <label><input type="checkbox" class="concern-cb" value="hearing or listening" /> Hearing / listening</label>
+              <label><input type="checkbox" class="concern-cb" data-key="speech" /> <span id="cb-speech"></span></label>
+              <label><input type="checkbox" class="concern-cb" data-key="words" /> <span id="cb-words"></span></label>
+              <label><input type="checkbox" class="concern-cb" data-key="fluency" /> <span id="cb-fluency"></span></label>
+              <label><input type="checkbox" class="concern-cb" data-key="hearing" /> <span id="cb-hearing"></span></label>
             </div>
           </div>
         </form>
 
+        <div class="letter-bar">
+          <span id="letter-preview-label" class="letter-bar-label"></span>
+          <button type="button" id="letter-lang-toggle" class="letter-lang-btn"></button>
+        </div>
+
         <div id="letter-print-area" class="letter-preview" aria-live="polite"></div>
 
         <div class="btn-row">
-          <button type="button" class="btn btn-primary" id="copy-letter-btn">Copy Message</button>
-          <button type="button" class="btn btn-secondary" id="print-letter-btn">Print / Save as PDF</button>
-          <button type="button" class="btn btn-danger" id="clear-form-btn">Clear Form</button>
+          <button type="button" class="btn btn-primary" id="copy-letter-btn"></button>
+          <button type="button" class="btn btn-secondary" id="print-letter-btn"></button>
+          <button type="button" class="btn btn-danger" id="clear-form-btn"></button>
           <span id="form-status" class="status-msg" aria-live="polite"></span>
         </div>
 
         <div class="sources">
-          <strong>Official public education resources:</strong>
+          <strong id="school-sources-title"></strong>
           <ul>
-            <li><a href="https://dese.mo.gov/special-education/compliance/parent-information" target="_blank" rel="noopener noreferrer">Missouri DESE Office of Special Education — Information for Parents &amp; Families</a></li>
-            <li><em>Outside Missouri?</em> Visit your state Department of Education website and search for "Special Education" or "Child Find."</li>
+            <li><a id="src-dese-parent" href="https://dese.mo.gov/special-education/compliance/parent-information" target="_blank" rel="noopener noreferrer"></a></li>
+            <li id="src-out-of-state"></li>
           </ul>
         </div>
       </div>
 
       <div class="card">
-        <h2>Plain-English Acronym Guide</h2>
-        <p class="muted">Tap any term you hear in clinic or school meetings for a plain-English overview.</p>
+        <h2 id="acronym-heading"></h2>
+        <p id="acronym-intro" class="muted"></p>
 
         <details class="acronym">
           <summary>First Steps</summary>
-          <p>Missouri's early intervention program for children from birth to age 3 with developmental delays or disabilities.</p>
+          <p id="acr-firststeps"></p>
         </details>
         <details class="acronym">
           <summary>IFSP (Individualized Family Service Plan)</summary>
-          <p>The written plan used in First Steps that outlines goals and supports for children under age 3 and their families.</p>
+          <p id="acr-ifsp"></p>
         </details>
         <details class="acronym">
           <summary>ECSE (Early Childhood Special Education)</summary>
-          <p>Public school district services available for eligible children ages 3 to 5.</p>
+          <p id="acr-ecse"></p>
         </details>
         <details class="acronym">
           <summary>IEP (Individualized Education Program)</summary>
-          <p>A written education plan created by a public school team and parents for an eligible student.</p>
+          <p id="acr-iep"></p>
         </details>
         <details class="acronym">
           <summary>504 Plan</summary>
-          <p>A school plan that provides classroom accommodations (such as preferential seating or extra time) for a child with a health or learning need.</p>
+          <p id="acr-504"></p>
         </details>
         <details class="acronym">
           <summary>SLP (Speech-Language Pathologist)</summary>
-          <p>A licensed specialist who evaluates and treats speech, language, social communication, and swallowing needs.</p>
+          <p id="acr-slp"></p>
         </details>
         <details class="acronym">
           <summary>Audiologist / Audiogram</summary>
-          <p>A specialist who evaluates hearing, and the chart used to show hearing test results.</p>
+          <p id="acr-audio"></p>
         </details>
       </div>
 
       <div class="card">
-        <h2>Age-3 Transition Overview (Missouri First Steps to School)</h2>
-        <p class="muted">If your child receives early intervention before age 3, here is how the transition to public school services generally unfolds in Missouri. Program names and timelines may vary in other states.</p>
+        <h2 id="transition-heading"></h2>
+        <p id="transition-intro" class="muted"></p>
 
         <table class="milestone-table">
           <thead>
             <tr>
-              <th>General Timeframe</th>
-              <th>What Typically Happens</th>
+              <th id="th-timeframe"></th>
+              <th id="th-happens"></th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td><strong>9 to 6 Months Before Age 3</strong></td>
-              <td>Talk with your First Steps Service Coordinator about upcoming transition planning and what options exist after age 3.</td>
+              <td><strong id="tr-1-time"></strong></td>
+              <td id="tr-1-desc"></td>
             </tr>
             <tr>
-              <td><strong>At Least 90 Days Before Age 3</strong></td>
-              <td>A transition conference with your local school district is typically planned so your family can learn about Early Childhood Special Education (ECSE) and community options.</td>
+              <td><strong id="tr-2-time"></strong></td>
+              <td id="tr-2-desc"></td>
             </tr>
             <tr>
-              <td><strong>Before the 3rd Birthday</strong></td>
-              <td>If you choose to pursue a school evaluation, signing consent promptly helps the school team review eligibility and plan next steps smoothly.</td>
+              <td><strong id="tr-3-time"></strong></td>
+              <td id="tr-3-desc"></td>
             </tr>
           </tbody>
         </table>
 
         <div class="sources">
-          <strong>Official Missouri early childhood transition resources:</strong>
+          <strong id="transition-sources-title"></strong>
           <ul>
-            <li><a href="https://dese.mo.gov/childhood/early-intervention/first-steps" target="_blank" rel="noopener noreferrer">Missouri DESE First Steps Program</a> (includes Transition from First Steps to ECSE guidance)</li>
-            <li><a href="https://dese.mo.gov/childhood/quality-programs/preschool-programs/early-childhood-special-education" target="_blank" rel="noopener noreferrer">Missouri DESE Early Childhood Special Education (ECSE)</a></li>
+            <li><a id="src-dese-fs" href="https://dese.mo.gov/childhood/early-intervention/first-steps" target="_blank" rel="noopener noreferrer"></a></li>
+            <li><a id="src-dese-ecse" href="https://dese.mo.gov/childhood/quality-programs/preschool-programs/early-childhood-special-education" target="_blank" rel="noopener noreferrer"></a></li>
           </ul>
         </div>
       </div>
@@ -624,91 +662,308 @@
   </main>
 
   <footer>
-    <div class="container">
-      Zero-PHI Informational Resource &bull; No personal information is collected or stored on this site.
-    </div>
+    <div class="container" id="footer-text"></div>
   </footer>
 
   <script>
     (function () {
-      /* ---------- 1. Main Tabs ---------- */
+      const COPY = {
+        en: {
+          docTitle: "While You Wait & School Help | Where to Start Finder",
+          backLink: "\u2190 Back to Where to Start Finder",
+          langToggle: "Español",
+          langToggleAria: "Switch language to Spanish",
+          pageTitle: "While You Wait & School Help",
+          pageSubtitle: "Practical everyday communication ideas, appointment prep, and public school resources for families.",
+          bannerStrong: "General Information Only:",
+          bannerText: "Everything on this page is general, publicly available educational information to help families feel prepared. It is not medical advice, speech therapy, legal advice, or a substitute for an evaluation by a licensed professional.",
+          tabWait: "1. While You Wait",
+          tabPrep: "2. Evaluation Prep",
+          tabSchool: "3. School & Age-3 Help",
+
+          waitHeading: "Everyday Communication Habits",
+          waitIntro: "Waiting for an appointment can feel frustrating. Choose your child's age group below for simple, everyday ways to encourage communication during routines you already do.",
+          ageLabels: {
+            "0-3": "Ages 0–3 (Early Communicators)",
+            "3-5": "Ages 3–5 (Preschoolers)",
+            "school": "School-Age Children"
+          },
+          habits: {
+            "0-3": [
+              { title: "Pause for five seconds", desc: "After asking a question or making a comment, silently count to five before jumping in. Giving extra time invites a child to respond with a sound, gesture, or word." },
+              { title: "Offer two visible choices", desc: 'Instead of yes/no questions ("Do you want milk?"), hold up two items and name them ("Milk or water?").' },
+              { title: "Narrate everyday routines", desc: 'Talk simply about what your child is doing during bath time, meals, or getting dressed ("Wash hands," "Big splash") instead of quizzing them with questions like "What color is that?"' },
+              { title: "Model and expand", desc: 'If your child says one word ("ball"), repeat it back and add one word ("big ball" or "roll ball") without asking them to repeat you.' }
+            ],
+            "3-5": [
+              { title: "Follow their lead during play", desc: "Sit at eye level and join what they are already interested in, commenting on what they build or pretend." },
+              { title: "Read together interactively", desc: 'Point to pictures, wonder aloud ("I wonder where the dog is going?"), and let your child turn pages or finish familiar rhymes.' },
+              { title: "Keep listening environments clear", desc: "Turn down background TV or music during conversations, face your child with light on your face, and get their attention before giving directions." },
+              { title: "Repeat clearly instead of correcting", desc: 'If a word comes out unclear, respond naturally using the clear version ("Yes, that is a big truck!") so they hear the model without feeling pressured.' }
+            ],
+            "school": [
+              { title: "Break directions into small steps", desc: "Give one or two steps at a time and check in gently rather than stacking long instructions." },
+              { title: "Use open-ended check-ins", desc: 'Swap "How was school?" for specific prompts like "What was the funniest thing that happened today?"' },
+              { title: "Protect quiet conversation time", desc: "Build in a few minutes of distraction-free talking during car rides, walks, or dinner." },
+              { title: "Note listening fatigue", desc: 'If your child seems extra tired after school or frequently asks "what?", jot down when and where it happens to share at your evaluation.' }
+            ]
+          },
+          waitSourcesTitle: "Learn more from accredited public sources:",
+          srcAshaMilestones: "ASHA Developmental Milestones (Birth to 5 Years) — American Speech-Language-Hearing Association",
+          srcAshaDev: "ASHA Typical Speech & Language Development — Tips for early childhood through elementary school",
+          srcCdcEarly: 'CDC "Learn the Signs. Act Early." — Free developmental milestone checklists and parent guides',
+
+          prepHeading: "Optional Ideas to Help You Prepare",
+          prepIntro: "You do not need to do all of these—use whichever ideas feel helpful for your family. Checkboxes work only on your screen right now and are never saved.",
+          prepItems: [
+            { title: "Capture a quick home video:", desc: "Consider recording one or two short phone videos (30–60 seconds) of your child playing, talking, or interacting at home, since many children are quieter in a new clinic setting." },
+            { title: "Jot down a few examples:", desc: "Note 5 to 10 words, sounds, or gestures your child uses regularly—plus any skills they seem to have stopped using." },
+            { title: "Gather helpful background if handy:", desc: "Bring ear infection history, newborn hearing screening notes, or any observations shared by daycare or teachers." },
+            { title: "Pack a comfort item:", desc: "A favorite small toy or snack can help your child settle in during the visit." }
+          ],
+          questionsHeading: "Questions You Might Consider Asking",
+          questionsIntro: "Feel free to pick one or two that fit your child's visit:",
+          questions: [
+            "What are one or two simple things we can focus on at home between visits?",
+            "Based on what you see today, would you recommend checking in with our local school district as well?",
+            "Should we also consider a hearing check or audiology evaluation?"
+          ],
+          prepSourcesTitle: "Accredited public resources on speech & hearing evaluations:",
+          srcPrepAsha: "ASHA Public Speech, Language & Hearing Resources",
+          srcPrepCdc: "CDC Learn the Signs. Act Early. — Concerned About Your Child's Development?",
+
+          letterHeading: "Written School Evaluation Request Starter",
+          letterIntro: "Public school districts offer free speech, language, and hearing evaluations for eligible children starting at age 3—even if your child is not yet enrolled in kindergarten. You can use this optional message starter to reach out to your local school or district special education office.",
+          privacyStrong: "Zero-PHI Privacy Guarantee:",
+          privacyText: "Nothing you type below is saved, tracked, or sent anywhere. It stays strictly on your screen and disappears when you close this tab or click Clear Form. This is a general communication template, not legal advice.",
+          lblParentName: "Your Name (Parent / Guardian)",
+          phParentName: "e.g., Jordan Smith",
+          lblChildName: "Child's Name",
+          phChildName: "e.g., Alex Smith",
+          lblChildDob: "Child's Date of Birth",
+          lblSchoolDistrict: "School District or School Name",
+          phSchoolDistrict: "e.g., Local Public School District",
+          lblContactInfo: "Best Phone Number or Email",
+          phContactInfo: "e.g., (555) 123-4567 or email",
+          lblConcerns: "Areas you would like the school team to look at (optional):",
+          cbLabels: {
+            speech: "Speech sounds / clarity",
+            words: "Understanding or using words",
+            fluency: "Stuttering / fluency",
+            hearing: "Hearing / listening"
+          },
+          letterPreviewLabelEn: "Message Preview (English)",
+          letterPreviewLabelEs: "Message Preview (Spanish)",
+          switchLetterToEs: "Switch letter to Spanish",
+          switchLetterToEn: "Switch letter to English",
+          btnCopy: "Copy Message",
+          btnPrint: "Print / Save as PDF",
+          btnClear: "Clear Form",
+          statusCopied: "Message copied to clipboard.",
+          statusCopyFallback: "Select the message text above to copy.",
+          statusCleared: "Form cleared.",
+          schoolSourcesTitle: "Official public education resources:",
+          srcDeseParent: "Missouri DESE Office of Special Education — Information for Parents & Families",
+          srcOutOfState: 'Outside Missouri? Visit your state Department of Education website and search for "Special Education" or "Child Find."',
+
+          acronymHeading: "Plain-English Acronym Guide",
+          acronymIntro: "Tap any term you hear in clinic or school meetings for a plain-English overview.",
+          acronyms: {
+            firststeps: "Missouri's early intervention program for children from birth to age 3 with developmental delays or disabilities.",
+            ifsp: "The written plan used in First Steps that outlines goals and supports for children under age 3 and their families.",
+            ecse: "Public school district services available for eligible children ages 3 to 5.",
+            iep: "A written education plan created by a public school team and parents for an eligible student.",
+            plan504: "A school plan that provides classroom accommodations (such as preferential seating or extra time) for a child with a health or learning need.",
+            slp: "A licensed specialist who evaluates and treats speech, language, social communication, and swallowing needs.",
+            audio: "A specialist who evaluates hearing, and the chart used to show hearing test results."
+          },
+
+          transitionHeading: "Age-3 Transition Overview (Missouri First Steps to School)",
+          transitionIntro: "If your child receives early intervention before age 3, here is how the transition to public school services generally unfolds in Missouri. Program names and timelines may vary in other states.",
+          thTimeframe: "General Timeframe",
+          thHappens: "What Typically Happens",
+          tr1Time: "9 to 6 Months Before Age 3",
+          tr1Desc: "Talk with your First Steps Service Coordinator about upcoming transition planning and what options exist after age 3.",
+          tr2Time: "At Least 90 Days Before Age 3",
+          tr2Desc: "A transition conference with your local school district is typically planned so your family can learn about Early Childhood Special Education (ECSE) and community options.",
+          tr3Time: "Before the 3rd Birthday",
+          tr3Desc: "If you choose to pursue a school evaluation, signing consent promptly helps the school team review eligibility and plan next steps smoothly.",
+          transitionSourcesTitle: "Official Missouri early childhood transition resources:",
+          srcDeseFs: "Missouri DESE First Steps Program (includes Transition from First Steps to ECSE guidance)",
+          srcDeseEcse: "Missouri DESE Early Childhood Special Education (ECSE)",
+          footerText: "Zero-PHI Informational Resource \u2022 No personal information is collected or stored on this site."
+        },
+
+        es: {
+          docTitle: "Mientras espera y ayuda escolar | Guía de Inicio",
+          backLink: "\u2190 Volver a la Guía de Inicio",
+          langToggle: "English",
+          langToggleAria: "Cambiar el idioma a inglés",
+          pageTitle: "Mientras espera y ayuda escolar",
+          pageSubtitle: "Ideas prácticas de comunicación diaria, preparación para citas y recursos de escuelas públicas para familias.",
+          bannerStrong: "Solo información general:",
+          bannerText: "Todo en esta página es información educativa general y pública para ayudar a las familias a sentirse preparadas. No es consejo médico, terapia del habla, asesoría legal ni sustituye una evaluación por un profesional con licencia.",
+          tabWait: "1. Mientras espera",
+          tabPrep: "2. Preparación",
+          tabSchool: "3. Escuela y transición (3 años)",
+
+          waitHeading: "Hábitos diarios de comunicación",
+          waitIntro: "Esperar una cita puede ser frustrante. Elija el grupo de edad de su hijo(a) para ver ideas sencillas y cotidianas que fomentan la comunicación durante sus rutinas diarias.",
+          ageLabels: {
+            "0-3": "0 a 3 años (Primeras palabras)",
+            "3-5": "3 a 5 años (Preescolar)",
+            "school": "Edad escolar"
+          },
+          habits: {
+            "0-3": [
+              { title: "Haga una pausa de cinco segundos", desc: "Después de hacer una pregunta o un comentario, cuente mentalmente hasta cinco antes de hablar de nuevo. Dar tiempo extra invita a su hijo(a) a responder con un sonido, gesto o palabra." },
+              { title: "Ofrezca dos opciones visibles", desc: 'En lugar de preguntas de sí o no ("¿Quieres leche?"), muestre dos objetos y nómbrelos ("¿Leche o agua?").' },
+              { title: "Narre las rutinas diarias", desc: 'Hable de forma sencilla sobre lo que su hijo(a) está haciendo durante el baño, las comidas o al vestirse ("Lavar manos", "Gran chapoteo") en lugar de hacer preguntas tipo examen como "¿Qué color es ese?".' },
+              { title: "Modele y amplíe", desc: 'Si su hijo(a) dice una palabra ("pelota"), repítala agregando una palabra más ("pelota grande" o "rodar pelota") sin pedirle que lo repita.' }
+            ],
+            "3-5": [
+              { title: "Siga su iniciativa al jugar", desc: "Siéntese a la altura de sus ojos y únase a lo que ya le interesa, comentando sobre lo que construye o imagina." },
+              { title: "Lean juntos de forma interactiva", desc: 'Señale las imágenes, haga preguntas abiertas ("¿A dónde irá el perrito?") y deje que su hijo(a) pase las páginas o complete rimas conocidas.' },
+              { title: "Mantenga un ambiente claro para escuchar", desc: "Baje el volumen de la televisión o la música al conversar, mire a su hijo(a) de frente con buena luz en su rostro y llame su atención antes de darle indicaciones." },
+              { title: "Repita con claridad en lugar de corregir", desc: 'Si una palabra no se entiende bien, responda de forma natural usando la palabra clara ("¡Sí, ese es un camión grande!") para que escuche el modelo sin sentirse presionado(a).' }
+            ],
+            "school": [
+              { title: "Divida las indicaciones en pasos pequeños", desc: "Dé uno o dos pasos a la vez y verifique con calma en lugar de dar instrucciones muy largas." },
+              { title: "Use preguntas abiertas para conversar", desc: 'Cambie "¿Cómo te fue en la escuela?" por preguntas específicas como "¿Qué fue lo más divertido que pasó hoy?".' },
+              { title: "Proteja momentos tranquilos para hablar", desc: "Reserve unos minutos de conversación sin distracciones durante los viajes en auto, caminatas o la cena." },
+              { title: "Observe el cansancio al escuchar", desc: 'Si su hijo(a) parece muy cansado(a) después de la escuela o pregunta "¿qué?" con frecuencia, anote cuándo y dónde ocurre para compartirlo en su evaluación.' }
+            ]
+          },
+          waitSourcesTitle: "Aprenda más en fuentes públicas acreditadas (sitios oficiales):",
+          srcAshaMilestones: "ASHA — Hitos del desarrollo (nacimiento a 5 años) (en inglés)",
+          srcAshaDev: "ASHA — Desarrollo típico del habla y el lenguaje (en inglés)",
+          srcCdcEarly: 'CDC "Aprenda los signos. Reaccione pronto." — Listas gratuitas de indicadores del desarrollo',
+
+          prepHeading: "Ideas opcionales para ayudarle a prepararse",
+          prepIntro: "No necesita hacer todo esto: use solo las ideas que sean útiles para su familia. Las casillas funcionan solo en su pantalla ahora mismo y nunca se guardan.",
+          prepItems: [
+            { title: "Grabe un video corto en casa:", desc: "Considere grabar uno o dos videos cortos en su teléfono (30 a 60 segundos) de su hijo(a) jugando, hablando o interactuando en casa, ya que muchos niños hablan menos en una clínica nueva." },
+            { title: "Anote algunos ejemplos:", desc: "Escriba de 5 a 10 palabras, sonidos o gestos que su hijo(a) usa con regularidad, además de cualquier habilidad que parezca haber dejado de usar." },
+            { title: "Reúna antecedentes si los tiene a la mano:", desc: "Lleve el historial de infecciones de oído, notas de la prueba auditiva de recién nacido o comentarios de la guardería o maestros." },
+            { title: "Empaque algo que le dé tranquilidad:", desc: "Un juguete pequeño favorito o un bocadillo puede ayudar a su hijo(a) a sentirse cómodo(a) durante la visita." }
+          ],
+          questionsHeading: "Preguntas que podría considerar hacer",
+          questionsIntro: "Puede elegir una o dos que se ajusten a la cita de su hijo(a):",
+          questions: [
+            "¿Cuáles son una o dos cosas sencillas en las que podemos enfocarnos en casa entre visitas?",
+            "Según lo que ve hoy, ¿nos recomendaría comunicarnos también con nuestro distrito escolar local?",
+            "¿Deberíamos considerar también una revisión de audición o una evaluación de audiología?"
+          ],
+          prepSourcesTitle: "Recursos públicos acreditados sobre evaluaciones del habla y la audición:",
+          srcPrepAsha: "ASHA — Recursos públicos de habla, lenguaje y audición (en inglés)",
+          srcPrepCdc: 'CDC "Aprenda los signos. Reaccione pronto." — ¿Le preocupa el desarrollo de su hijo(a)?',
+
+          letterHeading: "Borrador de solicitud escrita de evaluación escolar",
+          letterIntro: "Los distritos escolares públicos ofrecen evaluaciones gratuitas de habla, lenguaje y audición para niños elegibles a partir de los 3 años, incluso si su hijo(a) aún no asiste al kínder. Puede usar este borrador opcional para comunicarse con su escuela local o la oficina de educación especial del distrito.",
+          privacyStrong: "Garantía de privacidad (Cero PHI):",
+          privacyText: "Nada de lo que escriba abajo se guarda, rastrea ni envía a ningún lugar. Permanece únicamente en su pantalla y desaparece al cerrar esta pestaña o hacer clic en Borrar formulario. Esta es una plantilla general de comunicación, no asesoría legal.",
+          lblParentName: "Su nombre (Padre / Madre / Tutor)",
+          phParentName: "ej., María López",
+          lblChildName: "Nombre del niño(a)",
+          phChildName: "ej., Mateo López",
+          lblChildDob: "Fecha de nacimiento del niño(a)",
+          lblSchoolDistrict: "Distrito escolar o nombre de la escuela",
+          phSchoolDistrict: "ej., Distrito Escolar Público Local",
+          lblContactInfo: "Mejor número de teléfono o correo electrónico",
+          phContactInfo: "ej., (555) 123-4567 o correo electrónico",
+          lblConcerns: "Áreas que le gustaría que el equipo escolar revise (opcional):",
+          cbLabels: {
+            speech: "Sonidos del habla / claridad",
+            words: "Comprensión o uso de palabras",
+            fluency: "Tartamudez / fluidez",
+            hearing: "Audición / escucha"
+          },
+          letterPreviewLabelEn: "Vista previa del mensaje (Inglés — lista para enviar a la escuela)",
+          letterPreviewLabelEs: "Vista previa del mensaje (Español)",
+          switchLetterToEs: "Cambiar carta a español",
+          switchLetterToEn: "Cambiar carta a inglés",
+          btnCopy: "Copiar mensaje",
+          btnPrint: "Imprimir / Guardar PDF",
+          btnClear: "Borrar formulario",
+          statusCopied: "Mensaje copiado al portapapeles.",
+          statusCopyFallback: "Seleccione el texto arriba para copiarlo.",
+          statusCleared: "Formulario borrado.",
+          schoolSourcesTitle: "Recursos oficiales de educación pública:",
+          srcDeseParent: "Oficina de Educación Especial de Missouri DESE — Información para padres y familias (en inglés)",
+          srcOutOfState: '¿Vive fuera de Missouri? Visite el sitio web del Departamento de Educación de su estado y busque "Special Education" o "Child Find".',
+
+          acronymHeading: "Guía de siglas en lenguaje sencillo",
+          acronymIntro: "Toque cualquier término que escuche en la clínica o en reuniones escolares para ver una explicación sencilla.",
+          acronyms: {
+            firststeps: "Programa de intervención temprana de Missouri para niños desde el nacimiento hasta los 3 años con retrasos en el desarrollo o discapacidades.",
+            ifsp: "Plan escrito utilizado en First Steps que describe metas y apoyos para niños menores de 3 años y sus familias.",
+            ecse: "Servicios del distrito escolar público disponibles para niños elegibles de 3 a 5 años.",
+            iep: "Plan educativo escrito creado por un equipo de la escuela pública y los padres para un estudiante elegible.",
+            plan504: "Plan escolar que brinda adaptaciones en el salón de clases (como asientos preferenciales o tiempo adicional) para un niño con una necesidad médica o de aprendizaje.",
+            slp: "Patólogo(a) del habla y el lenguaje: especialista con licencia que evalúa y trata necesidades del habla, lenguaje, comunicación social y deglución.",
+            audio: "Audiólogo(a) / Audiograma: especialista que evalúa la audición, y la gráfica que muestra los resultados de la prueba auditiva."
+          },
+
+          transitionHeading: "Resumen de la transición a los 3 años (de First Steps a la escuela en Missouri)",
+          transitionIntro: "Si su hijo(a) recibe intervención temprana antes de los 3 años, así es como generalmente ocurre la transición a los servicios escolares públicos en Missouri. Los nombres de los programas y los plazos pueden variar en otros estados.",
+          thTimeframe: "Plazo general",
+          thHappens: "Qué suele ocurrir",
+          tr1Time: "9 a 6 meses antes de cumplir 3 años",
+          tr1Desc: "Hable con su Coordinador(a) de Servicios de First Steps sobre la planificación de la transición y las opciones disponibles después de los 3 años.",
+          tr2Time: "Al menos 90 días antes de cumplir 3 años",
+          tr2Desc: "Por lo general se programa una reunión de transición con su distrito escolar local para que su familia conozca Educación Especial para la Primera Infancia (ECSE) y otras opciones comunitarias.",
+          tr3Time: "Antes del 3.er cumpleaños",
+          tr3Desc: "Si decide solicitar una evaluación escolar, firmar el consentimiento a tiempo ayuda al equipo escolar a revisar la elegibilidad y planear los siguientes pasos sin interrupciones.",
+          transitionSourcesTitle: "Recursos oficiales de transición temprana en Missouri:",
+          srcDeseFs: "Programa First Steps de Missouri DESE (incluye guía de transición a ECSE) (en inglés)",
+          srcDeseEcse: "Educación Especial para la Primera Infancia (ECSE) de Missouri DESE (en inglés)",
+          footerText: "Recurso informativo Cero PHI \u2022 No se recopila ni guarda información personal en este sitio."
+        }
+      };
+
+      const CONCERN_TEXT = {
+        en: {
+          speech: "speech sounds and clarity",
+          words: "understanding or using words",
+          fluency: "stuttering or speech fluency",
+          hearing: "hearing or listening"
+        },
+        es: {
+          speech: "sonidos del habla y claridad",
+          words: "comprensión o uso de palabras",
+          fluency: "tartamudez o fluidez del habla",
+          hearing: "audición o escucha"
+        }
+      };
+
+      const urlParams = new URLSearchParams(window.location.search);
+      let currentLang = urlParams.get("lang") === "es" ? "es" : "en";
+      let letterLang = currentLang;
+      let currentAge = "0-3";
+
+      /* ---------- Elements ---------- */
+      const el = (id) => document.getElementById(id);
       const tabButtons = document.querySelectorAll(".tab-btn");
       const tabPanels = document.querySelectorAll(".tab-panel");
+      const ageButtons = document.querySelectorAll(".age-btn");
+      const concernBoxes = document.querySelectorAll(".concern-cb");
 
+      /* ---------- Tabs ---------- */
       tabButtons.forEach((btn) => {
         btn.addEventListener("click", () => {
           tabButtons.forEach((b) => b.setAttribute("aria-selected", "false"));
           tabPanels.forEach((p) => p.classList.remove("active"));
           btn.setAttribute("aria-selected", "true");
-          const target = document.getElementById(btn.getAttribute("aria-controls"));
+          const target = el(btn.getAttribute("aria-controls"));
           if (target) target.classList.add("active");
         });
       });
 
-      /* ---------- 2. Age-Filtered Everyday Habits ---------- */
-      const habitsByAge = {
-        "0-3": [
-          {
-            title: "Pause for five seconds",
-            desc: "After asking a question or making a comment, silently count to five before jumping in. Giving extra time invites a child to respond with a sound, gesture, or word."
-          },
-          {
-            title: "Offer two visible choices",
-            desc: 'Instead of yes/no questions ("Do you want milk?"), hold up two items and name them ("Milk or water?").'
-          },
-          {
-            title: "Narrate everyday routines",
-            desc: 'Talk simply about what your child is doing during bath time, meals, or getting dressed ("Wash hands," "Big splash") instead of quizzing them with questions like "What color is that?"'
-          },
-          {
-            title: "Model and expand",
-            desc: 'If your child says one word ("ball"), repeat it back and add one word ("big ball" or "roll ball") without asking them to repeat you.'
-          }
-        ],
-        "3-5": [
-          {
-            title: "Follow their lead during play",
-            desc: "Sit at eye level and join what they are already interested in, commenting on what they build or pretend."
-          },
-          {
-            title: "Read together interactively",
-            desc: 'Point to pictures, wonder aloud ("I wonder where the dog is going?"), and let your child turn pages or finish familiar rhymes.'
-          },
-          {
-            title: "Keep listening environments clear",
-            desc: "Turn down background TV or music during conversations, face your child with light on your face, and get their attention before giving directions."
-          },
-          {
-            title: "Repeat clearly instead of correcting",
-            desc: 'If a word comes out unclear, respond naturally using the clear version ("Yes, that is a big truck!") so they hear the model without feeling pressured.'
-          }
-        ],
-        "school": [
-          {
-            title: "Break directions into small steps",
-            desc: "Give one or two steps at a time and check in gently rather than stacking long instructions."
-          },
-          {
-            title: "Use open-ended check-ins",
-            desc: 'Swap "How was school?" for specific prompts like "What was the funniest thing that happened today?"'
-          },
-          {
-            title: "Protect quiet conversation time",
-            desc: "Build in a few minutes of distraction-free talking during car rides, walks, or dinner."
-          },
-          {
-            title: "Note listening fatigue",
-            desc: 'If your child seems extra tired after school or frequently asks "what?", jot down when and where it happens to share at your evaluation.'
-          }
-        ]
-      };
-
-      const habitListEl = document.getElementById("habit-list");
-      const ageButtons = document.querySelectorAll(".age-btn");
-
-      function renderHabits(ageKey) {
-        habitListEl.textContent = "";
-        const items = habitsByAge[ageKey] || [];
+      /* ---------- Age Habits ---------- */
+      function renderHabits() {
+        const listEl = el("habit-list");
+        listEl.textContent = "";
+        const items = COPY[currentLang].habits[currentAge] || [];
         items.forEach((item) => {
           const li = document.createElement("li");
           li.className = "habit-item";
@@ -718,7 +973,7 @@
           span.textContent = item.desc;
           li.appendChild(strong);
           li.appendChild(span);
-          habitListEl.appendChild(li);
+          listEl.appendChild(li);
         });
       }
 
@@ -726,30 +981,21 @@
         btn.addEventListener("click", () => {
           ageButtons.forEach((b) => b.classList.remove("active"));
           btn.classList.add("active");
-          renderHabits(btn.dataset.age);
+          currentAge = btn.dataset.age;
+          renderHabits();
         });
       });
-      renderHabits("0-3");
 
-      /* ---------- 3. Zero-PHI School Letter Builder ---------- */
-      const parentNameEl = document.getElementById("parentName");
-      const childNameEl = document.getElementById("childName");
-      const childDobEl = document.getElementById("childDob");
-      const schoolDistrictEl = document.getElementById("schoolDistrict");
-      const contactInfoEl = document.getElementById("contactInfo");
-      const concernBoxes = document.querySelectorAll(".concern-cb");
-      const previewEl = document.getElementById("letter-print-area");
-      const statusEl = document.getElementById("form-status");
-
-      function formatDateInput(isoStr) {
-        if (!isoStr) return "[Child's Date of Birth]";
+      /* ---------- Letter Builder ---------- */
+      function formatDateInput(isoStr, lang) {
+        if (!isoStr) return lang === "es" ? "[Fecha de nacimiento]" : "[Child's Date of Birth]";
         const parts = isoStr.split("-");
         if (parts.length !== 3) return isoStr;
         return parts[1] + "/" + parts[2] + "/" + parts[0];
       }
 
-      function formatToday() {
-        return new Date().toLocaleDateString("en-US", {
+      function formatToday(lang) {
+        return new Date().toLocaleDateString(lang === "es" ? "es-US" : "en-US", {
           year: "numeric",
           month: "long",
           day: "numeric"
@@ -757,76 +1003,230 @@
       }
 
       function updateLetterPreview() {
-        const parentName = parentNameEl.value.trim() || "[Your Name]";
-        const childName = childNameEl.value.trim() || "[Child's Name]";
-        const childDob = formatDateInput(childDobEl.value);
-        const district = schoolDistrictEl.value.trim() || "[School District or School Name]";
-        const contact = contactInfoEl.value.trim() || "[Your Phone Number or Email]";
+        const t = COPY[currentLang];
+        el("letter-preview-label").textContent =
+          letterLang === "en" ? t.letterPreviewLabelEn : t.letterPreviewLabelEs;
+        el("letter-lang-toggle").textContent =
+          letterLang === "en" ? t.switchLetterToEs : t.switchLetterToEn;
+
+        const parentName = el("parentName").value.trim() || (letterLang === "es" ? "[Su nombre]" : "[Your Name]");
+        const childName = el("childName").value.trim() || (letterLang === "es" ? "[Nombre del niño(a)]" : "[Child's Name]");
+        const childDob = formatDateInput(el("childDob").value, letterLang);
+        const district = el("schoolDistrict").value.trim() || (letterLang === "es" ? "[Distrito escolar o escuela]" : "[School District or School Name]");
+        const contact = el("contactInfo").value.trim() || (letterLang === "es" ? "[Su teléfono o correo electrónico]" : "[Your Phone Number or Email]");
 
         const selectedConcerns = Array.from(concernBoxes)
           .filter((cb) => cb.checked)
-          .map((cb) => cb.value);
+          .map((cb) => CONCERN_TEXT[letterLang][cb.dataset.key]);
 
-        const concernLine = selectedConcerns.length > 0
-          ? "In particular, we have noticed questions or concerns related to " + selectedConcerns.join(", ") + "."
-          : "We would appreciate the opportunity to discuss our questions regarding speech, language, or hearing development.";
+        let lines;
+        if (letterLang === "es") {
+          const concernLine = selectedConcerns.length > 0
+            ? "En particular, tenemos preguntas o inquietudes relacionadas con: " + selectedConcerns.join(", ") + "."
+            : "Agradeceríamos la oportunidad de conversar sobre nuestras preguntas acerca del desarrollo del habla, el lenguaje o la audición.";
+          lines = [
+            formatToday("es"),
+            "",
+            "A la Dirección de Educación Especial / Dirección Escolar,",
+            district,
+            "",
+            "Asunto: Solicitud de información sobre una evaluación de habla, lenguaje o audición",
+            "",
+            "Estimado equipo escolar,",
+            "",
+            "Le escribo como padre/madre o tutor(a) de " + childName + " (Fecha de nacimiento: " + childDob + "). " + concernLine,
+            "",
+            "Quisiera solicitar una evaluación escolar para determinar si " + childName + " puede ser elegible para recibir servicios de habla, lenguaje o audición a través del distrito. Por favor indíqueme los próximos pasos y cualquier formulario de consentimiento que deba firmar para iniciar el proceso.",
+            "",
+            "Puede comunicarse conmigo al: " + contact,
+            "",
+            "Muchas gracias por su tiempo y ayuda.",
+            "",
+            "Atentamente,",
+            parentName
+          ];
+        } else {
+          const concernLine = selectedConcerns.length > 0
+            ? "In particular, we have noticed questions or concerns related to " + selectedConcerns.join(", ") + "."
+            : "We would appreciate the opportunity to discuss our questions regarding speech, language, or hearing development.";
+          lines = [
+            formatToday("en"),
+            "",
+            "To the Director of Special Education / School Principal,",
+            district,
+            "",
+            "Subject: Request for Information About a Speech, Language, or Hearing Evaluation",
+            "",
+            "Hello,",
+            "",
+            "I am writing as the parent/guardian of " + childName + " (Date of Birth: " + childDob + "). " + concernLine,
+            "",
+            "I would like to request a school evaluation to determine whether " + childName + " may be eligible for speech, language, or hearing services through the district. Please let me know the next steps and any consent forms I need to sign to get the process started.",
+            "",
+            "You can reach me at: " + contact,
+            "",
+            "Thank you for your time and help.",
+            "",
+            "Sincerely,",
+            parentName
+          ];
+        }
 
-        const letterText = [
-          formatToday(),
-          "",
-          "To the Director of Special Education / School Principal,",
-          district,
-          "",
-          "Subject: Request for Information About a Speech, Language, or Hearing Evaluation",
-          "",
-          "Hello,",
-          "",
-          "I am writing as the parent/guardian of " + childName + " (Date of Birth: " + childDob + "). " + concernLine,
-          "",
-          "I would like to request a school evaluation to determine whether " + childName + " may be eligible for speech, language, or hearing services through the district. Please let me know the next steps and any consent forms I need to sign to get the process started.",
-          "",
-          "You can reach me at: " + contact,
-          "",
-          "Thank you for your time and help.",
-          "",
-          "Sincerely,",
-          parentName
-        ].join("\n");
-
-        previewEl.textContent = letterText;
+        el("letter-print-area").textContent = lines.join("\n");
       }
 
-      [parentNameEl, childNameEl, childDobEl, schoolDistrictEl, contactInfoEl].forEach((el) => {
-        el.addEventListener("input", updateLetterPreview);
+      /* ---------- Apply Page Language ---------- */
+      function applyLanguage() {
+        const t = COPY[currentLang];
+        document.documentElement.lang = currentLang;
+        document.title = t.docTitle;
+
+        el("back-link").textContent = t.backLink;
+        el("lang-toggle").textContent = t.langToggle;
+        el("lang-toggle").setAttribute("aria-label", t.langToggleAria);
+        el("page-title").textContent = t.pageTitle;
+        el("page-subtitle").textContent = t.pageSubtitle;
+        el("banner-strong").textContent = t.bannerStrong;
+        el("banner-text").textContent = t.bannerText;
+
+        el("tab-wait").textContent = t.tabWait;
+        el("tab-prep").textContent = t.tabPrep;
+        el("tab-school").textContent = t.tabSchool;
+
+        // Tab 1
+        el("wait-heading").textContent = t.waitHeading;
+        el("wait-intro").textContent = t.waitIntro;
+        el("age-btn-0-3").textContent = t.ageLabels["0-3"];
+        el("age-btn-3-5").textContent = t.ageLabels["3-5"];
+        el("age-btn-school").textContent = t.ageLabels["school"];
+        renderHabits();
+        el("wait-sources-title").textContent = t.waitSourcesTitle;
+        el("src-asha-milestones").textContent = t.srcAshaMilestones;
+        el("src-asha-dev").textContent = t.srcAshaDev;
+        el("src-cdc-early").textContent = t.srcCdcEarly;
+
+        // Tab 2
+        el("prep-heading").textContent = t.prepHeading;
+        el("prep-intro").textContent = t.prepIntro;
+        t.prepItems.forEach((item, idx) => {
+          el("prep-item-" + (idx + 1) + "-title").textContent = item.title;
+          el("prep-item-" + (idx + 1) + "-desc").textContent = item.desc;
+        });
+        el("questions-heading").textContent = t.questionsHeading;
+        el("questions-intro").textContent = t.questionsIntro;
+        const qList = el("question-list");
+        qList.textContent = "";
+        t.questions.forEach((q) => {
+          const li = document.createElement("li");
+          li.textContent = q;
+          qList.appendChild(li);
+        });
+        el("prep-sources-title").textContent = t.prepSourcesTitle;
+        el("src-prep-asha").textContent = t.srcPrepAsha;
+        el("src-prep-cdc").textContent = t.srcPrepCdc;
+
+        // Tab 3
+        el("letter-heading").textContent = t.letterHeading;
+        el("letter-intro").textContent = t.letterIntro;
+        el("privacy-strong").textContent = t.privacyStrong;
+        el("privacy-text").textContent = t.privacyText;
+
+        el("lbl-parentName").textContent = t.lblParentName;
+        el("parentName").placeholder = t.phParentName;
+        el("lbl-childName").textContent = t.lblChildName;
+        el("childName").placeholder = t.phChildName;
+        el("lbl-childDob").textContent = t.lblChildDob;
+        el("lbl-schoolDistrict").textContent = t.lblSchoolDistrict;
+        el("schoolDistrict").placeholder = t.phSchoolDistrict;
+        el("lbl-contactInfo").textContent = t.lblContactInfo;
+        el("contactInfo").placeholder = t.phContactInfo;
+        el("lbl-concerns").textContent = t.lblConcerns;
+
+        el("cb-speech").textContent = t.cbLabels.speech;
+        el("cb-words").textContent = t.cbLabels.words;
+        el("cb-fluency").textContent = t.cbLabels.fluency;
+        el("cb-hearing").textContent = t.cbLabels.hearing;
+
+        el("copy-letter-btn").textContent = t.btnCopy;
+        el("print-letter-btn").textContent = t.btnPrint;
+        el("clear-form-btn").textContent = t.btnClear;
+
+        el("school-sources-title").textContent = t.schoolSourcesTitle;
+        el("src-dese-parent").textContent = t.srcDeseParent;
+        el("src-out-of-state").textContent = t.srcOutOfState;
+
+        el("acronym-heading").textContent = t.acronymHeading;
+        el("acronym-intro").textContent = t.acronymIntro;
+        el("acr-firststeps").textContent = t.acronyms.firststeps;
+        el("acr-ifsp").textContent = t.acronyms.ifsp;
+        el("acr-ecse").textContent = t.acronyms.ecse;
+        el("acr-iep").textContent = t.acronyms.iep;
+        el("acr-504").textContent = t.acronyms.plan504;
+        el("acr-slp").textContent = t.acronyms.slp;
+        el("acr-audio").textContent = t.acronyms.audio;
+
+        el("transition-heading").textContent = t.transitionHeading;
+        el("transition-intro").textContent = t.transitionIntro;
+        el("th-timeframe").textContent = t.thTimeframe;
+        el("th-happens").textContent = t.thHappens;
+        el("tr-1-time").textContent = t.tr1Time;
+        el("tr-1-desc").textContent = t.tr1Desc;
+        el("tr-2-time").textContent = t.tr2Time;
+        el("tr-2-desc").textContent = t.tr2Desc;
+        el("tr-3-time").textContent = t.tr3Time;
+        el("tr-3-desc").textContent = t.tr3Desc;
+        el("transition-sources-title").textContent = t.transitionSourcesTitle;
+        el("src-dese-fs").textContent = t.srcDeseFs;
+        el("src-dese-ecse").textContent = t.srcDeseEcse;
+
+        el("footer-text").textContent = t.footerText;
+
+        updateLetterPreview();
+      }
+
+      /* ---------- Event Listeners ---------- */
+      el("lang-toggle").addEventListener("click", () => {
+        currentLang = currentLang === "en" ? "es" : "en";
+        letterLang = currentLang;
+        applyLanguage();
+      });
+
+      el("letter-lang-toggle").addEventListener("click", () => {
+        letterLang = letterLang === "en" ? "es" : "en";
+        updateLetterPreview();
+      });
+
+      ["parentName", "childName", "childDob", "schoolDistrict", "contactInfo"].forEach((id) => {
+        el(id).addEventListener("input", updateLetterPreview);
       });
       concernBoxes.forEach((cb) => cb.addEventListener("change", updateLetterPreview));
-      updateLetterPreview();
 
       function showStatus(msg) {
+        const statusEl = el("form-status");
         statusEl.textContent = msg;
         setTimeout(() => {
           if (statusEl.textContent === msg) statusEl.textContent = "";
         }, 3000);
       }
 
-      document.getElementById("copy-letter-btn").addEventListener("click", async () => {
+      el("copy-letter-btn").addEventListener("click", async () => {
         try {
-          await navigator.clipboard.writeText(previewEl.textContent);
-          showStatus("Message copied to clipboard.");
+          await navigator.clipboard.writeText(el("letter-print-area").textContent);
+          showStatus(COPY[currentLang].statusCopied);
         } catch (err) {
-          showStatus("Select the message text above to copy.");
+          showStatus(COPY[currentLang].statusCopyFallback);
         }
       });
 
-      document.getElementById("print-letter-btn").addEventListener("click", () => {
-        window.print();
+      el("print-letter-btn").addEventListener("click", () => window.print());
+
+      el("clear-form-btn").addEventListener("click", () => {
+        el("letter-form").reset();
+        updateLetterPreview();
+        showStatus(COPY[currentLang].statusCleared);
       });
 
-      document.getElementById("clear-form-btn").addEventListener("click", () => {
-        document.getElementById("letter-form").reset();
-        updateLetterPreview();
-        showStatus("Form cleared.");
-      });
+      applyLanguage();
     })();
   </script>
 </body>
