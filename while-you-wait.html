@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>While You Wait &amp; School Help | Where to Start Finder</title>
+  <style>
+    :root {
+      --bg: #f7f9fc;
+      --surface: #ffffff;
+      --primary: #1b4965;
+      --primary-hover: #13354a;
+      --accent: #2a7f62;
+      --accent-soft: #eaf5f0;
+      --warn-bg: #fff8e6;
+      --warn-border: #e6b800;
+      --text: #1f2933;
+      --muted: #52606d;
+      --border: #d9e2ec;
+      --radius: 10px;
+      --shadow: 0 2px 8px rgba(16, 42, 67, 0.06);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--primary);
+      color: #ffffff;
+      padding: 1.25rem 1rem 1.5rem;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 1rem;
+    }
+
+    .back-link {
+      display: inline-block;
+      color: #d9e8f5;
+      text-decoration: none;
+      font-size: 0.92rem;
+      margin-bottom: 0.5rem;
+    }
+    .back-link:hover { text-decoration: underline; color: #ffffff; }
+
+    header h1 {
+      margin: 0.15rem 0 0.35rem;
+      font-size: 1.65rem;
+      line-height: 1.25;
+    }
+
+    header p {
+      margin: 0;
+      color: #e4eef7;
+      font-size: 0.98rem;
+    }
+
+    main {
+      padding: 1.25rem 0 3rem;
+    }
+
+    .banner {
+      background: var(--warn-bg);
+      border-left: 4px solid var(--warn-border);
+      border-radius: 6px;
+      padding: 0.85rem 1rem;
+      font-size: 0.92rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .privacy-banner {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 6px;
+      padding: 0.85rem 1rem;
+      font-size: 0.92rem;
+      margin-bottom: 1rem;
+    }
+
+    /* Main Section Tabs */
+    .tabs {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.25rem;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 0.5rem;
+    }
+
+    .tab-btn {
+      background: var(--surface);
+      color: var(--primary);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.55rem 1rem;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .tab-btn:hover { background: #ebf2f7; }
+
+    .tab-btn[aria-selected="true"] {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      margin-bottom: 1.25rem;
+      box-shadow: var(--shadow);
+    }
+
+    h2 {
+      margin-top: 0;
+      font-size: 1.3rem;
+      color: var(--primary);
+    }
+
+    h3 {
+      margin-top: 1.1rem;
+      margin-bottom: 0.5rem;
+      font-size: 1.05rem;
+      color: var(--primary);
+    }
+
+    .muted {
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+
+    /* Age Filter Pills */
+    .age-pills {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin: 0.75rem 0 1rem;
+    }
+
+    .age-btn {
+      background: #eef4f8;
+      color: var(--primary);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.45rem 0.9rem;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .age-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    .habit-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 0.75rem;
+    }
+
+    .habit-item {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.9rem 1rem;
+      background: #fbfdff;
+    }
+
+    .habit-item strong {
+      display: block;
+      color: var(--primary);
+      margin-bottom: 0.2rem;
+    }
+
+    /* Optional Session-Only Checklist */
+    .check-list {
+      list-style: none;
+      padding: 0;
+      margin: 0.5rem 0 0;
+      display: grid;
+      gap: 0.65rem;
+    }
+
+    .check-list label {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      cursor: pointer;
+      padding: 0.6rem 0.75rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #fbfdff;
+    }
+
+    .check-list input[type="checkbox"] {
+      margin-top: 0.25rem;
+      width: 1.1rem;
+      height: 1.1rem;
+      flex-shrink: 0;
+      accent-color: var(--accent);
+    }
+
+    .question-list {
+      margin: 0.5rem 0 0;
+      padding-left: 1.25rem;
+    }
+    .question-list li { margin-bottom: 0.5rem; }
+
+    /* Source Box */
+    .sources {
+      margin-top: 1.1rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .sources strong { color: var(--text); }
+    .sources ul { margin: 0.35rem 0 0; padding-left: 1.2rem; }
+    .sources li { margin-bottom: 0.25rem; }
+    .sources a { color: var(--primary); }
+
+    /* Letter Starter Form */
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.85rem;
+      margin-bottom: 1rem;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+      color: var(--text);
+    }
+
+    .field input[type="text"],
+    .field input[type="date"] {
+      width: 100%;
+      padding: 0.55rem 0.65rem;
+      border: 1px solid #bcccdc;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      font-family: inherit;
+    }
+
+    .concern-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.25rem;
+      margin: 0.5rem 0 1rem;
+    }
+
+    .concern-group label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.93rem;
+      cursor: pointer;
+    }
+
+    .letter-preview {
+      background: #fdfdfd;
+      border: 1px solid #bcccdc;
+      border-radius: 8px;
+      padding: 1.15rem;
+      white-space: pre-wrap;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 0.96rem;
+      line-height: 1.55;
+      color: #102a43;
+      margin-bottom: 0.9rem;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      align-items: center;
+    }
+
+    .btn {
+      border: none;
+      border-radius: 7px;
+      padding: 0.6rem 1rem;
+      font-size: 0.93rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-primary { background: var(--primary); color: #ffffff; }
+    .btn-primary:hover { background: var(--primary-hover); }
+
+    .btn-secondary { background: #e6eff6; color: var(--primary); }
+    .btn-secondary:hover { background: #d5e5f2; }
+
+    .btn-danger { background: #fcebea; color: #9b1c1c; }
+    .btn-danger:hover { background: #f8d7da; }
+
+    .status-msg {
+      font-size: 0.88rem;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* Acronym Accordion */
+    details.acronym {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.65rem 0.9rem;
+      margin-bottom: 0.55rem;
+      background: #fbfdff;
+    }
+
+    details.acronym summary {
+      font-weight: 600;
+      color: var(--primary);
+      cursor: pointer;
+    }
+
+    details.acronym p {
+      margin: 0.45rem 0 0;
+      font-size: 0.94rem;
+    }
+
+    /* Transition Table */
+    .milestone-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.65rem;
+      font-size: 0.93rem;
+    }
+
+    .milestone-table th,
+    .milestone-table td {
+      text-align: left;
+      padding: 0.7rem 0.75rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    .milestone-table th {
+      background: #eef4f8;
+      color: var(--primary);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.25rem 0;
+      text-align: center;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    /* Clean Print Mode: Print ONLY the school letter */
+    @media print {
+      body * { visibility: hidden; }
+      #letter-print-area, #letter-print-area * { visibility: visible; }
+      #letter-print-area {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        border: none !important;
+        padding: 0 !important;
+        font-size: 11.5pt;
+        color: #000000;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a class="back-link" href="./index.html">&larr; Back to Where to Start Finder</a>
+      <h1>While You Wait &amp; School Help</h1>
+      <p>Practical everyday communication ideas, appointment prep, and public school resources for families.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="banner" role="note">
+      <strong>General Information Only:</strong> Everything on this page is general, publicly available educational information to help families feel prepared. It is not medical advice, speech therapy, legal advice, or a substitute for an evaluation by a licensed professional.
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="Resource Sections">
+      <button class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-wait" id="tab-wait">1. While You Wait</button>
+      <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-prep" id="tab-prep">2. Evaluation Prep</button>
+      <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-school" id="tab-school">3. School &amp; Age-3 Help</button>
+    </div>
+
+    <!-- ==================== TAB 1: WHILE YOU WAIT ==================== -->
+    <section id="panel-wait" class="tab-panel active" role="tabpanel" aria-labelledby="tab-wait">
+      <div class="card">
+        <h2>Everyday Communication Habits</h2>
+        <p class="muted">Waiting for an appointment can feel frustrating. Choose your child's age group below for simple, everyday ways to encourage communication during routines you already do.</p>
+
+        <div class="age-pills" role="group" aria-label="Select age group">
+          <button type="button" class="age-btn active" data-age="0-3">Ages 0–3 (Early Communicators)</button>
+          <button type="button" class="age-btn" data-age="3-5">Ages 3–5 (Preschoolers)</button>
+          <button type="button" class="age-btn" data-age="school">School-Age Children</button>
+        </div>
+
+        <ul id="habit-list" class="habit-list"></ul>
+
+        <div class="sources">
+          <strong>Learn more from accredited public sources:</strong>
+          <ul>
+            <li><a href="https://www.asha.org/public/developmental-milestones/" target="_blank" rel="noopener noreferrer">ASHA Developmental Milestones (Birth to 5 Years)</a> — American Speech-Language-Hearing Association</li>
+            <li><a href="https://www.asha.org/public/speech/development/" target="_blank" rel="noopener noreferrer">ASHA Typical Speech &amp; Language Development</a> — Tips for early childhood through elementary school</li>
+            <li><a href="https://www.cdc.gov/act-early/index.html" target="_blank" rel="noopener noreferrer">CDC "Learn the Signs. Act Early."</a> — Free developmental milestone checklists and parent guides</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: EVALUATION PREP ==================== -->
+    <section id="panel-prep" class="tab-panel" role="tabpanel" aria-labelledby="tab-prep">
+      <div class="card">
+        <h2>Optional Ideas to Help You Prepare</h2>
+        <p class="muted">You do not need to do all of these—use whichever ideas feel helpful for your family. Checkboxes work only on your screen right now and are never saved.</p>
+
+        <ul class="check-list">
+          <li>
+            <label>
+              <input type="checkbox" />
+              <span><strong>Capture a quick home video:</strong> Consider recording one or two short phone videos (30–60 seconds) of your child playing, talking, or interacting at home, since many children are quieter in a new clinic setting.</span>
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" />
+              <span><strong>Jot down a few examples:</strong> Note 5 to 10 words, sounds, or gestures your child uses regularly—plus any skills they seem to have stopped using.</span>
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" />
+              <span><strong>Gather helpful background if handy:</strong> Bring ear infection history, newborn hearing screening notes, or any observations shared by daycare or teachers.</span>
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" />
+              <span><strong>Pack a comfort item:</strong> A favorite small toy or snack can help your child settle in during the visit.</span>
+            </label>
+          </li>
+        </ul>
+
+        <h3>Questions You Might Consider Asking</h3>
+        <p class="muted">Feel free to pick one or two that fit your child's visit:</p>
+        <ul class="question-list">
+          <li>What are one or two simple things we can focus on at home between visits?</li>
+          <li>Based on what you see today, would you recommend checking in with our local school district as well?</li>
+          <li>Should we also consider a hearing check or audiology evaluation?</li>
+          <!-- Optional extra clinician tip slot: Add additional SLP-recommended question(s) here -->
+        </ul>
+
+        <div class="sources">
+          <strong>Accredited public resources on speech &amp; hearing evaluations:</strong>
+          <ul>
+            <li><a href="https://www.asha.org/public/speech/development/" target="_blank" rel="noopener noreferrer">ASHA Public Speech, Language &amp; Hearing Resources</a></li>
+            <li><a href="https://www.cdc.gov/act-early/index.html" target="_blank" rel="noopener noreferrer">CDC Learn the Signs. Act Early. — Concerned About Your Child's Development?</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: SCHOOL & AGE-3 HELP ==================== -->
+    <section id="panel-school" class="tab-panel" role="tabpanel" aria-labelledby="tab-school">
+      <div class="card">
+        <h2>Written School Evaluation Request Starter</h2>
+        <p class="muted">Public school districts offer free speech, language, and hearing evaluations for eligible children starting at age 3—even if your child is not yet enrolled in kindergarten. You can use this optional message starter to reach out to your local school or district special education office.</p>
+
+        <div class="privacy-banner" role="note">
+          <strong>Zero-PHI Privacy Guarantee:</strong> Nothing you type below is saved, tracked, or sent anywhere. It stays strictly on your screen and disappears when you close this tab or click <em>Clear Form</em>. This is a general communication template, not legal advice.
+        </div>
+
+        <form id="letter-form" autocomplete="off">
+          <div class="form-grid">
+            <div class="field">
+              <label for="parentName">Your Name (Parent / Guardian)</label>
+              <input type="text" id="parentName" placeholder="e.g., Jordan Smith" />
+            </div>
+            <div class="field">
+              <label for="childName">Child's Name</label>
+              <input type="text" id="childName" placeholder="e.g., Alex Smith" />
+            </div>
+            <div class="field">
+              <label for="childDob">Child's Date of Birth</label>
+              <input type="date" id="childDob" />
+            </div>
+            <div class="field">
+              <label for="schoolDistrict">School District or School Name</label>
+              <input type="text" id="schoolDistrict" placeholder="e.g., Local Public School District" />
+            </div>
+            <div class="field">
+              <label for="contactInfo">Best Phone Number or Email</label>
+              <input type="text" id="contactInfo" placeholder="e.g., (555) 123-4567 or email" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Areas you would like the school team to look at (optional):</label>
+            <div class="concern-group">
+              <label><input type="checkbox" class="concern-cb" value="speech sounds and clarity" /> Speech sounds / clarity</label>
+              <label><input type="checkbox" class="concern-cb" value="understanding or using words" /> Understanding or using words</label>
+              <label><input type="checkbox" class="concern-cb" value="stuttering or speech fluency" /> Stuttering / fluency</label>
+              <label><input type="checkbox" class="concern-cb" value="hearing or listening" /> Hearing / listening</label>
+            </div>
+          </div>
+        </form>
+
+        <div id="letter-print-area" class="letter-preview" aria-live="polite"></div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn-primary" id="copy-letter-btn">Copy Message</button>
+          <button type="button" class="btn btn-secondary" id="print-letter-btn">Print / Save as PDF</button>
+          <button type="button" class="btn btn-danger" id="clear-form-btn">Clear Form</button>
+          <span id="form-status" class="status-msg" aria-live="polite"></span>
+        </div>
+
+        <div class="sources">
+          <strong>Official public education resources:</strong>
+          <ul>
+            <li><a href="https://dese.mo.gov/special-education/compliance/parent-information" target="_blank" rel="noopener noreferrer">Missouri DESE Office of Special Education — Information for Parents &amp; Families</a></li>
+            <li><em>Outside Missouri?</em> Visit your state Department of Education website and search for "Special Education" or "Child Find."</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Plain-English Acronym Guide</h2>
+        <p class="muted">Tap any term you hear in clinic or school meetings for a plain-English overview.</p>
+
+        <details class="acronym">
+          <summary>First Steps</summary>
+          <p>Missouri's early intervention program for children from birth to age 3 with developmental delays or disabilities.</p>
+        </details>
+        <details class="acronym">
+          <summary>IFSP (Individualized Family Service Plan)</summary>
+          <p>The written plan used in First Steps that outlines goals and supports for children under age 3 and their families.</p>
+        </details>
+        <details class="acronym">
+          <summary>ECSE (Early Childhood Special Education)</summary>
+          <p>Public school district services available for eligible children ages 3 to 5.</p>
+        </details>
+        <details class="acronym">
+          <summary>IEP (Individualized Education Program)</summary>
+          <p>A written education plan created by a public school team and parents for an eligible student.</p>
+        </details>
+        <details class="acronym">
+          <summary>504 Plan</summary>
+          <p>A school plan that provides classroom accommodations (such as preferential seating or extra time) for a child with a health or learning need.</p>
+        </details>
+        <details class="acronym">
+          <summary>SLP (Speech-Language Pathologist)</summary>
+          <p>A licensed specialist who evaluates and treats speech, language, social communication, and swallowing needs.</p>
+        </details>
+        <details class="acronym">
+          <summary>Audiologist / Audiogram</summary>
+          <p>A specialist who evaluates hearing, and the chart used to show hearing test results.</p>
+        </details>
+      </div>
+
+      <div class="card">
+        <h2>Age-3 Transition Overview (Missouri First Steps to School)</h2>
+        <p class="muted">If your child receives early intervention before age 3, here is how the transition to public school services generally unfolds in Missouri. Program names and timelines may vary in other states.</p>
+
+        <table class="milestone-table">
+          <thead>
+            <tr>
+              <th>General Timeframe</th>
+              <th>What Typically Happens</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>9 to 6 Months Before Age 3</strong></td>
+              <td>Talk with your First Steps Service Coordinator about upcoming transition planning and what options exist after age 3.</td>
+            </tr>
+            <tr>
+              <td><strong>At Least 90 Days Before Age 3</strong></td>
+              <td>A transition conference with your local school district is typically planned so your family can learn about Early Childhood Special Education (ECSE) and community options.</td>
+            </tr>
+            <tr>
+              <td><strong>Before the 3rd Birthday</strong></td>
+              <td>If you choose to pursue a school evaluation, signing consent promptly helps the school team review eligibility and plan next steps smoothly.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="sources">
+          <strong>Official Missouri early childhood transition resources:</strong>
+          <ul>
+            <li><a href="https://dese.mo.gov/childhood/early-intervention/first-steps" target="_blank" rel="noopener noreferrer">Missouri DESE First Steps Program</a> (includes Transition from First Steps to ECSE guidance)</li>
+            <li><a href="https://dese.mo.gov/childhood/quality-programs/preschool-programs/early-childhood-special-education" target="_blank" rel="noopener noreferrer">Missouri DESE Early Childhood Special Education (ECSE)</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      Zero-PHI Informational Resource &bull; No personal information is collected or stored on this site.
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      /* ---------- 1. Main Tabs ---------- */
+      const tabButtons = document.querySelectorAll(".tab-btn");
+      const tabPanels = document.querySelectorAll(".tab-panel");
+
+      tabButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          tabButtons.forEach((b) => b.setAttribute("aria-selected", "false"));
+          tabPanels.forEach((p) => p.classList.remove("active"));
+          btn.setAttribute("aria-selected", "true");
+          const target = document.getElementById(btn.getAttribute("aria-controls"));
+          if (target) target.classList.add("active");
+        });
+      });
+
+      /* ---------- 2. Age-Filtered Everyday Habits ---------- */
+      const habitsByAge = {
+        "0-3": [
+          {
+            title: "Pause for five seconds",
+            desc: "After asking a question or making a comment, silently count to five before jumping in. Giving extra time invites a child to respond with a sound, gesture, or word."
+          },
+          {
+            title: "Offer two visible choices",
+            desc: 'Instead of yes/no questions ("Do you want milk?"), hold up two items and name them ("Milk or water?").'
+          },
+          {
+            title: "Narrate everyday routines",
+            desc: 'Talk simply about what your child is doing during bath time, meals, or getting dressed ("Wash hands," "Big splash") instead of quizzing them with questions like "What color is that?"'
+          },
+          {
+            title: "Model and expand",
+            desc: 'If your child says one word ("ball"), repeat it back and add one word ("big ball" or "roll ball") without asking them to repeat you.'
+          }
+        ],
+        "3-5": [
+          {
+            title: "Follow their lead during play",
+            desc: "Sit at eye level and join what they are already interested in, commenting on what they build or pretend."
+          },
+          {
+            title: "Read together interactively",
+            desc: 'Point to pictures, wonder aloud ("I wonder where the dog is going?"), and let your child turn pages or finish familiar rhymes.'
+          },
+          {
+            title: "Keep listening environments clear",
+            desc: "Turn down background TV or music during conversations, face your child with light on your face, and get their attention before giving directions."
+          },
+          {
+            title: "Repeat clearly instead of correcting",
+            desc: 'If a word comes out unclear, respond naturally using the clear version ("Yes, that is a big truck!") so they hear the model without feeling pressured.'
+          }
+        ],
+        "school": [
+          {
+            title: "Break directions into small steps",
+            desc: "Give one or two steps at a time and check in gently rather than stacking long instructions."
+          },
+          {
+            title: "Use open-ended check-ins",
+            desc: 'Swap "How was school?" for specific prompts like "What was the funniest thing that happened today?"'
+          },
+          {
+            title: "Protect quiet conversation time",
+            desc: "Build in a few minutes of distraction-free talking during car rides, walks, or dinner."
+          },
+          {
+            title: "Note listening fatigue",
+            desc: 'If your child seems extra tired after school or frequently asks "what?", jot down when and where it happens to share at your evaluation.'
+          }
+        ]
+      };
+
+      const habitListEl = document.getElementById("habit-list");
+      const ageButtons = document.querySelectorAll(".age-btn");
+
+      function renderHabits(ageKey) {
+        habitListEl.textContent = "";
+        const items = habitsByAge[ageKey] || [];
+        items.forEach((item) => {
+          const li = document.createElement("li");
+          li.className = "habit-item";
+          const strong = document.createElement("strong");
+          strong.textContent = item.title;
+          const span = document.createElement("span");
+          span.textContent = item.desc;
+          li.appendChild(strong);
+          li.appendChild(span);
+          habitListEl.appendChild(li);
+        });
+      }
+
+      ageButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          ageButtons.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          renderHabits(btn.dataset.age);
+        });
+      });
+      renderHabits("0-3");
+
+      /* ---------- 3. Zero-PHI School Letter Builder ---------- */
+      const parentNameEl = document.getElementById("parentName");
+      const childNameEl = document.getElementById("childName");
+      const childDobEl = document.getElementById("childDob");
+      const schoolDistrictEl = document.getElementById("schoolDistrict");
+      const contactInfoEl = document.getElementById("contactInfo");
+      const concernBoxes = document.querySelectorAll(".concern-cb");
+      const previewEl = document.getElementById("letter-print-area");
+      const statusEl = document.getElementById("form-status");
+
+      function formatDateInput(isoStr) {
+        if (!isoStr) return "[Child's Date of Birth]";
+        const parts = isoStr.split("-");
+        if (parts.length !== 3) return isoStr;
+        return parts[1] + "/" + parts[2] + "/" + parts[0];
+      }
+
+      function formatToday() {
+        return new Date().toLocaleDateString("en-US", {
+          year: "numeric",
+          month: "long",
+          day: "numeric"
+        });
+      }
+
+      function updateLetterPreview() {
+        const parentName = parentNameEl.value.trim() || "[Your Name]";
+        const childName = childNameEl.value.trim() || "[Child's Name]";
+        const childDob = formatDateInput(childDobEl.value);
+        const district = schoolDistrictEl.value.trim() || "[School District or School Name]";
+        const contact = contactInfoEl.value.trim() || "[Your Phone Number or Email]";
+
+        const selectedConcerns = Array.from(concernBoxes)
+          .filter((cb) => cb.checked)
+          .map((cb) => cb.value);
+
+        const concernLine = selectedConcerns.length > 0
+          ? "In particular, we have noticed questions or concerns related to " + selectedConcerns.join(", ") + "."
+          : "We would appreciate the opportunity to discuss our questions regarding speech, language, or hearing development.";
+
+        const letterText = [
+          formatToday(),
+          "",
+          "To the Director of Special Education / School Principal,",
+          district,
+          "",
+          "Subject: Request for Information About a Speech, Language, or Hearing Evaluation",
+          "",
+          "Hello,",
+          "",
+          "I am writing as the parent/guardian of " + childName + " (Date of Birth: " + childDob + "). " + concernLine,
+          "",
+          "I would like to request a school evaluation to determine whether " + childName + " may be eligible for speech, language, or hearing services through the district. Please let me know the next steps and any consent forms I need to sign to get the process started.",
+          "",
+          "You can reach me at: " + contact,
+          "",
+          "Thank you for your time and help.",
+          "",
+          "Sincerely,",
+          parentName
+        ].join("\n");
+
+        previewEl.textContent = letterText;
+      }
+
+      [parentNameEl, childNameEl, childDobEl, schoolDistrictEl, contactInfoEl].forEach((el) => {
+        el.addEventListener("input", updateLetterPreview);
+      });
+      concernBoxes.forEach((cb) => cb.addEventListener("change", updateLetterPreview));
+      updateLetterPreview();
+
+      function showStatus(msg) {
+        statusEl.textContent = msg;
+        setTimeout(() => {
+          if (statusEl.textContent === msg) statusEl.textContent = "";
+        }, 3000);
+      }
+
+      document.getElementById("copy-letter-btn").addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(previewEl.textContent);
+          showStatus("Message copied to clipboard.");
+        } catch (err) {
+          showStatus("Select the message text above to copy.");
+        }
+      });
+
+      document.getElementById("print-letter-btn").addEventListener("click", () => {
+        window.print();
+      });
+
+      document.getElementById("clear-form-btn").addEventListener("click", () => {
+        document.getElementById("letter-form").reset();
+        updateLetterPreview();
+        showStatus("Form cleared.");
+      });
+    })();
+  </script>
+</body>
+</html>
