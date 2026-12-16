@@ -327,6 +327,14 @@
     });
   }
 
+  function formatList(items, lang) {
+    if (items.length <= 1) return items[0] || "";
+    var conj = lang === "es" ? " y " : " and ";
+    if (items.length === 2) return items[0] + conj + items[1];
+    var sep = lang === "es" ? " y " : ", and ";
+    return items.slice(0, -1).join(", ") + sep + items[items.length - 1];
+  }
+  
   function updateLetterPreview() {
     var t = COPY[currentLang];
     el("letter-preview-label").textContent =
@@ -349,7 +357,7 @@
     var lines;
     if (letterLang === "es") {
       var concernLineEs = selectedConcerns.length > 0
-        ? "En particular, tenemos preguntas o inquietudes relacionadas con: " + selectedConcerns.join(", ") + "."
+        ? "En particular, tenemos preguntas o inquietudes relacionadas con: " + formatList(selectedConcerns, "es") + "."
         : "Agradeceríamos la oportunidad de conversar sobre nuestras preguntas acerca del desarrollo del habla, el lenguaje o la audición.";
       lines = [
         formatToday("es"),
@@ -374,7 +382,7 @@
       ];
     } else {
       var concernLineEn = selectedConcerns.length > 0
-        ? "In particular, we have noticed questions or concerns related to " + selectedConcerns.join(", ") + "."
+        ? "In particular, we have noticed questions or concerns related to " + formatList(selectedConcerns, "en") + "."
         : "We would appreciate the opportunity to discuss our questions regarding speech, language, or hearing development.";
       lines = [
         formatToday("en"),
