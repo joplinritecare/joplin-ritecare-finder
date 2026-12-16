@@ -763,6 +763,11 @@ a:focus-visible {
   text-decoration: none;
 }
 
+@page {
+  size: letter portrait;
+  margin: 0.55in;
+}
+
 /* Clean Print Stylesheet for Exam Room Handouts */
 @media print {
   body {
