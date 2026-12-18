@@ -1,4 +1,4 @@
-/* While You Wait & School Help — Zero-PHI Client-Side Script */
+/* While You Wait & School Help — Zero-PHI Client-Side Script (v2.0) */
 (function () {
   "use strict";
 
@@ -48,22 +48,42 @@
       srcAshaDev: "ASHA Typical Speech & Language Development — Tips for early childhood through elementary school",
       srcCdcEarly: 'CDC "Learn the Signs. Act Early." — Free developmental milestone checklists and parent guides',
 
+      hearingCardHeading: "Hearing Checks & Early 1-3-6 Benchmarks",
+      hearingSpeechTitle: "Speech services and full hearing evaluations go hand in hand",
+      hearingSpeechDesc: "Even if your child passed a newborn or school hearing screening, families receiving or waiting for speech services may want to consider a comprehensive audiological evaluation. It is common for children to pass an early screening and still have hearing changes or mild hearing loss that affects speech and language.",
+      ehdiHeading: "Newborn & Early Hearing Benchmarks (1-3-6)",
+      ehdiIntro: "National Early Hearing Detection and Intervention (EHDI) benchmarks help families act promptly if a baby does not pass a hearing screening or is not meeting hearing and communication milestones:",
+      thEhdiAge: "Benchmark",
+      thEhdiGoal: "What It Means",
+      ehdi1Age: "By 1 Month of Age",
+      ehdi1Desc: "Complete a newborn hearing screening (usually before leaving the hospital, or shortly after birth).",
+      ehdi3Age: "By 3 Months of Age",
+      ehdi3Desc: "If a baby does not pass screening, complete a comprehensive diagnostic hearing evaluation with a pediatric audiologist.",
+      ehdi6Age: "By 6 Months of Age",
+      ehdi6Desc: "If hearing loss is identified, begin early intervention services promptly so communication support starts early.",
+      hearingSourcesTitle: "Find pediatric audiology services & hearing resources:",
+      srcEhdiPals: "EHDI-PALS — National directory to find pediatric audiology clinics and hearing services",
+      srcAshaHearing: "ASHA Hearing & Balance Public Resources — American Speech-Language-Hearing Association",
+
       prepHeading: "Optional Ideas to Help You Prepare",
       prepIntro: "You do not need to do all of these—use whichever ideas feel helpful for your family. Checkboxes work only on your screen right now and are never saved.",
       prepItems: [
         { title: "Capture a quick home video:", desc: "Consider recording one or two short phone videos (30–60 seconds) of your child playing, talking, or interacting at home, since many children are quieter in a new clinic setting." },
         { title: "Jot down a few examples:", desc: "Note 5 to 10 words, sounds, or gestures your child uses regularly—plus any skills they seem to have stopped using." },
-        { title: "Gather helpful background if handy:", desc: "Bring ear infection history, newborn hearing screening notes, or any observations shared by daycare or teachers." },
+        { title: "Gather ear, hearing, and family history if handy:", desc: "Bring notes on newborn hearing screenings, previous hearing evaluations, middle ear history (ear infections, fluid, or ear tubes), and any family history of hearing loss or developmental delays." },
+        { title: "Bring existing plans or caregiver notes:", desc: "If your child has an existing educational plan (IFSP, IEP, or 504 Plan) or notes from daycare or teachers, having a copy can help the clinician see the full picture." },
         { title: "Pack a comfort item:", desc: "A favorite small toy or snack can help your child settle in during the visit." }
       ],
       questionsHeading: "Questions You Might Consider Asking",
       questionsIntro: "Feel free to pick one or two that fit your child's visit:",
       questions: [
+        "What is the next step, who should I contact, and when should that happen?",
         "What are one or two simple things we can focus on at home between visits?",
         "Based on what you see today, would you recommend checking in with our local school district as well?",
-        "Should we also consider a hearing check or audiology evaluation?"
+        "Should we also consider a comprehensive hearing evaluation with a pediatric audiologist?"
       ],
       prepSourcesTitle: "Accredited public resources on speech & hearing evaluations:",
+      srcPrepEhdiPals: "EHDI-PALS — Find pediatric audiology clinics and hearing services near you",
       srcPrepAsha: "ASHA Public Speech, Language & Hearing Resources",
       srcPrepCdc: "CDC Learn the Signs. Act Early. — Concerned About Your Child's Development?",
 
@@ -110,7 +130,8 @@
         iep: "A written education plan created by a public school team and parents for an eligible student.",
         plan504: "A school plan that provides classroom accommodations (such as preferential seating or extra time) for a child with a health or learning need.",
         slp: "A licensed specialist who evaluates and treats speech, language, social communication, and swallowing needs.",
-        audio: "A specialist who evaluates hearing, and the chart used to show hearing test results."
+        audio: "A specialist who evaluates hearing, and the chart used to show hearing test results.",
+        ehdi: "Early Hearing Detection and Intervention — the national 1-3-6 goal to screen hearing by 1 month, diagnose by 3 months, and start early intervention by 6 months."
       },
 
       transitionHeading: "Age-3 Transition Overview (Missouri First Steps to School)",
@@ -174,22 +195,42 @@
       srcAshaDev: "ASHA — Desarrollo típico del habla y el lenguaje (en inglés)",
       srcCdcEarly: 'CDC "Aprenda los signos. Reaccione pronto." — Listas gratuitas de indicadores del desarrollo',
 
+      hearingCardHeading: "Evaluaciones de audición y metas tempranas 1-3-6",
+      hearingSpeechTitle: "Los servicios del habla y la evaluación auditiva completa van de la mano",
+      hearingSpeechDesc: "Incluso si su hijo(a) pasó la prueba auditiva de recién nacido o una revisión escolar, las familias que reciben o esperan servicios del habla pueden considerar una evaluación audiológica completa. Es muy común que un niño pase una prueba temprana y aun así presente cambios o pérdida auditiva que afecte el habla y el lenguaje.",
+      ehdiHeading: "Metas de detección auditiva temprana (1-3-6)",
+      ehdiIntro: "Las metas nacionales de Detección e Intervención Auditiva Temprana (EHDI) ayudan a las familias a actuar a tiempo si un bebé no pasa la prueba auditiva o no alcanza los hitos esperados:",
+      thEhdiAge: "Meta",
+      thEhdiGoal: "Qué significa",
+      ehdi1Age: "Antes de 1 mes de edad",
+      ehdi1Desc: "Completar la prueba de audición del recién nacido (por lo general antes de salir del hospital o poco después de nacer).",
+      ehdi3Age: "Antes de los 3 meses",
+      ehdi3Desc: "Si el bebé no pasa la prueba, realizar una evaluación audiológica diagnóstica completa con un audiólogo pediátrico.",
+      ehdi6Age: "Antes de los 6 meses",
+      ehdi6Desc: "Si se identifica pérdida auditiva, iniciar servicios de intervención temprana para apoyar la comunicación desde el principio.",
+      hearingSourcesTitle: "Encuentre servicios de audiología pediátrica y recursos de audición:",
+      srcEhdiPals: "EHDI-PALS — Directorio nacional para encontrar clínicas de audiología pediátrica (en inglés)",
+      srcAshaHearing: "ASHA — Recursos públicos de audición y equilibrio (en inglés)",
+
       prepHeading: "Ideas opcionales para ayudarle a prepararse",
       prepIntro: "No necesita hacer todo esto: use solo las ideas que sean útiles para su familia. Las casillas funcionan solo en su pantalla ahora mismo y nunca se guardan.",
       prepItems: [
         { title: "Grabe un video corto en casa:", desc: "Considere grabar uno o dos videos cortos en su teléfono (30 a 60 segundos) de su hijo(a) jugando, hablando o interactuando en casa, ya que muchos niños hablan menos en una clínica nueva." },
         { title: "Anote algunos ejemplos:", desc: "Escriba de 5 a 10 palabras, sonidos o gestos que su hijo(a) usa con regularidad, además de cualquier habilidad que parezca haber dejado de usar." },
-        { title: "Reúna antecedentes si los tiene a la mano:", desc: "Lleve el historial de infecciones de oído, notas de la prueba auditiva de recién nacido o comentarios de la guardería o maestros." },
+        { title: "Reúna el historial auditivo y familiar si lo tiene a la mano:", desc: "Lleve notas de la prueba auditiva de recién nacido, evaluaciones de audición previas, historial del oído medio (infecciones de oído, líquido o tubitos) y cualquier antecedente familiar de pérdida auditiva o retrasos en el desarrollo." },
+        { title: "Lleve planes escolares o notas de cuidadores:", desc: "Si su hijo(a) ya tiene un plan educativo (IFSP, IEP o Plan 504) o comentarios de la guardería o maestros, llevar una copia ayuda al especialista a ver el panorama completo." },
         { title: "Empaque algo que le dé tranquilidad:", desc: "Un juguete pequeño favorito o un bocadillo puede ayudar a su hijo(a) a sentirse cómodo(a) durante la visita." }
       ],
       questionsHeading: "Preguntas que podría considerar hacer",
       questionsIntro: "Puede elegir una o dos que se ajusten a la cita de su hijo(a):",
       questions: [
+        "¿Cuál es el siguiente paso, con quién debo comunicarme y cuándo debería suceder?",
         "¿Cuáles son una o dos cosas sencillas en las que podemos enfocarnos en casa entre visitas?",
         "Según lo que ve hoy, ¿nos recomendaría comunicarnos también con nuestro distrito escolar local?",
-        "¿Deberíamos considerar también una revisión de audición o una evaluación de audiología?"
+        "¿Deberíamos considerar también una evaluación auditiva completa con un audiólogo pediátrico?"
       ],
       prepSourcesTitle: "Recursos públicos acreditados sobre evaluaciones del habla y la audición:",
+      srcPrepEhdiPals: "EHDI-PALS — Encuentre clínicas de audiología pediátrica y servicios de audición (en inglés)",
       srcPrepAsha: "ASHA — Recursos públicos de habla, lenguaje y audición (en inglés)",
       srcPrepCdc: 'CDC "Aprenda los signos. Reaccione pronto." — ¿Le preocupa el desarrollo de su hijo(a)?',
 
@@ -236,7 +277,8 @@
         iep: "Plan educativo escrito creado por un equipo de la escuela pública y los padres para un estudiante elegible.",
         plan504: "Plan escolar que brinda adaptaciones en el salón de clases (como asientos preferenciales o tiempo adicional) para un niño con una necesidad médica o de aprendizaje.",
         slp: "Patólogo(a) del habla y el lenguaje: especialista con licencia que evalúa y trata necesidades del habla, lenguaje, comunicación social y deglución.",
-        audio: "Audiólogo(a) / Audiograma: especialista que evalúa la audición, y la gráfica que muestra los resultados de la prueba auditiva."
+        audio: "Audiólogo(a) / Audiograma: especialista que evalúa la audición, y la gráfica que muestra los resultados de la prueba auditiva.",
+        ehdi: "Detección e Intervención Auditiva Temprana: la meta nacional 1-3-6 de evaluar la audición antes de 1 mes, diagnosticar antes de los 3 meses e iniciar intervención temprana antes de los 6 meses."
       },
 
       transitionHeading: "Resumen de la transición a los 3 años (de First Steps a la escuela en Missouri)",
@@ -334,7 +376,7 @@
     var sep = lang === "es" ? " y " : ", and ";
     return items.slice(0, -1).join(", ") + sep + items[items.length - 1];
   }
-  
+
   function updateLetterPreview() {
     var t = COPY[currentLang];
     el("letter-preview-label").textContent =
@@ -428,6 +470,7 @@
     el("tab-prep").textContent = t.tabPrep;
     el("tab-school").textContent = t.tabSchool;
 
+    // Tab 1: Habits
     el("wait-heading").textContent = t.waitHeading;
     el("wait-intro").textContent = t.waitIntro;
     el("age-btn-0-3").textContent = t.ageLabels["0-3"];
@@ -439,6 +482,25 @@
     el("src-asha-dev").textContent = t.srcAshaDev;
     el("src-cdc-early").textContent = t.srcCdcEarly;
 
+    // Tab 1: Hearing & 1-3-6 Card
+    el("hearing-card-heading").textContent = t.hearingCardHeading;
+    el("hearing-speech-title").textContent = t.hearingSpeechTitle;
+    el("hearing-speech-desc").textContent = t.hearingSpeechDesc;
+    el("ehdi-heading").textContent = t.ehdiHeading;
+    el("ehdi-intro").textContent = t.ehdiIntro;
+    el("th-ehdi-age").textContent = t.thEhdiAge;
+    el("th-ehdi-goal").textContent = t.thEhdiGoal;
+    el("ehdi-1-age").textContent = t.ehdi1Age;
+    el("ehdi-1-desc").textContent = t.ehdi1Desc;
+    el("ehdi-3-age").textContent = t.ehdi3Age;
+    el("ehdi-3-desc").textContent = t.ehdi3Desc;
+    el("ehdi-6-age").textContent = t.ehdi6Age;
+    el("ehdi-6-desc").textContent = t.ehdi6Desc;
+    el("hearing-sources-title").textContent = t.hearingSourcesTitle;
+    el("src-ehdi-pals").textContent = t.srcEhdiPals;
+    el("src-asha-hearing").textContent = t.srcAshaHearing;
+
+    // Tab 2: Evaluation Prep
     el("prep-heading").textContent = t.prepHeading;
     el("prep-intro").textContent = t.prepIntro;
     t.prepItems.forEach(function (item, idx) {
@@ -455,9 +517,11 @@
       qList.appendChild(li);
     });
     el("prep-sources-title").textContent = t.prepSourcesTitle;
+    el("src-prep-ehdi-pals").textContent = t.srcPrepEhdiPals;
     el("src-prep-asha").textContent = t.srcPrepAsha;
     el("src-prep-cdc").textContent = t.srcPrepCdc;
 
+    // Tab 3: School & Age-3
     el("letter-heading").textContent = t.letterHeading;
     el("letter-intro").textContent = t.letterIntro;
     el("privacy-strong").textContent = t.privacyStrong;
@@ -496,6 +560,7 @@
     el("acr-504").textContent = t.acronyms.plan504;
     el("acr-slp").textContent = t.acronyms.slp;
     el("acr-audio").textContent = t.acronyms.audio;
+    el("acr-ehdi").textContent = t.acronyms.ehdi;
 
     el("transition-heading").textContent = t.transitionHeading;
     el("transition-intro").textContent = t.transitionIntro;
