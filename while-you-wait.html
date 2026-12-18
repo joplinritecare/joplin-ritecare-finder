@@ -32,6 +32,7 @@
       <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-school" id="tab-school">3. School &amp; Age-3 Help</button>
     </div>
 
+    <!-- ==================== TAB 1: WHILE YOU WAIT ==================== -->
     <section id="panel-wait" class="tab-panel active" role="tabpanel" aria-labelledby="tab-wait">
       <div class="card">
         <h2 id="wait-heading">Everyday Communication Habits</h2>
@@ -54,8 +55,51 @@
           </ul>
         </div>
       </div>
+
+      <div class="card">
+        <h2 id="hearing-card-heading"></h2>
+        <div class="habit-item">
+          <strong id="hearing-speech-title"></strong>
+          <span id="hearing-speech-desc"></span>
+        </div>
+
+        <h3 id="ehdi-heading"></h3>
+        <p id="ehdi-intro" class="muted"></p>
+
+        <table class="milestone-table">
+          <thead>
+            <tr>
+              <th id="th-ehdi-age"></th>
+              <th id="th-ehdi-goal"></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong id="ehdi-1-age"></strong></td>
+              <td id="ehdi-1-desc"></td>
+            </tr>
+            <tr>
+              <td><strong id="ehdi-3-age"></strong></td>
+              <td id="ehdi-3-desc"></td>
+            </tr>
+            <tr>
+              <td><strong id="ehdi-6-age"></strong></td>
+              <td id="ehdi-6-desc"></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="sources">
+          <strong id="hearing-sources-title"></strong>
+          <ul>
+            <li><a id="src-ehdi-pals" href="https://www.ehdi-pals.org/" target="_blank" rel="noopener noreferrer"></a></li>
+            <li><a id="src-asha-hearing" href="https://www.asha.org/public/hearing/" target="_blank" rel="noopener noreferrer"></a></li>
+          </ul>
+        </div>
+      </div>
     </section>
 
+    <!-- ==================== TAB 2: EVALUATION PREP ==================== -->
     <section id="panel-prep" class="tab-panel" role="tabpanel" aria-labelledby="tab-prep">
       <div class="card">
         <h2 id="prep-heading"></h2>
@@ -86,6 +130,12 @@
               <span><strong id="prep-item-4-title"></strong> <span id="prep-item-4-desc"></span></span>
             </label>
           </li>
+          <li>
+            <label>
+              <input type="checkbox" />
+              <span><strong id="prep-item-5-title"></strong> <span id="prep-item-5-desc"></span></span>
+            </label>
+          </li>
         </ul>
 
         <h3 id="questions-heading"></h3>
@@ -95,6 +145,7 @@
         <div class="sources">
           <strong id="prep-sources-title"></strong>
           <ul>
+            <li><a id="src-prep-ehdi-pals" href="https://www.ehdi-pals.org/" target="_blank" rel="noopener noreferrer"></a></li>
             <li><a id="src-prep-asha" href="https://www.asha.org/public/speech/development/" target="_blank" rel="noopener noreferrer"></a></li>
             <li><a id="src-prep-cdc" href="https://www.cdc.gov/act-early/index.html" target="_blank" rel="noopener noreferrer"></a></li>
           </ul>
@@ -102,6 +153,7 @@
       </div>
     </section>
 
+    <!-- ==================== TAB 3: SCHOOL & AGE-3 HELP ==================== -->
     <section id="panel-school" class="tab-panel" role="tabpanel" aria-labelledby="tab-school">
       <div class="card">
         <h2 id="letter-heading"></h2>
@@ -201,6 +253,10 @@
         <details class="acronym">
           <summary>Audiologist / Audiogram</summary>
           <p id="acr-audio"></p>
+        </details>
+        <details class="acronym">
+          <summary>EHDI (1-3-6)</summary>
+          <p id="acr-ehdi"></p>
         </details>
       </div>
 
