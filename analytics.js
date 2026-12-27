@@ -1,7 +1,7 @@
 // analytics.js — Cookieless, Zero-PHI Azure Application Insights for Joplin RiteCare
 (function () {
   var SITE_ROLE = 'ritecare-start'; // <-- Change to 'ritecare-portal' for portal.joplinritecare.org
-  var CONNECTION_STRING = 'PASTE_YOUR_APP_INSIGHTS_CONNECTION_STRING_HERE';
+  var CONNECTION_STRING = 'InstrumentationKey=8e65e3e9-a5a7-47e3-a34f-443bd1e99759;IngestionEndpoint=https://centralus-2.in.applicationinsights.azure.com/;LiveEndpoint=https://centralus.livediagnostics.monitor.azure.com/;ApplicationId=34a3e509-cd9e-4e63-8017-3538d7a152b7';
 
   if (!CONNECTION_STRING || CONNECTION_STRING.indexOf('InstrumentationKey=') === -1) {
     return;
